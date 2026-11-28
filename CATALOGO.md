@@ -99,7 +99,14 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
 2. **Qual o Objetivo da Verdade?**  
    Publicação: [WordPress](https://nissieloeulirico.wordpress.com/2026/11/08/qual-o-objetivo-da-verdade/)
 
-## 6. Apresentação autoral
+## 6. Músicas
+
+1. **Deserto De Amor**  
+   Composição musical baseada na obra poética de Nissiel, O Eulírico.  
+   Registro audiovisual: [YouTube](https://youtu.be/A7jlyQgIdbc?is=YGK1xoR7Kzos2MT5)  
+   Arquivo de registro: [musicas/deserto-de-amor.md](musicas/deserto-de-amor.md) · [Acervo musical no site oficial](https://nissieloeulirico.com.br/musicas/)
+
+## 7. Apresentação autoral
 
 1. **Nissiel, O Eulírico: poesia, pensamento e imaginação**  
    Publicação: [WordPress](https://nissieloeulirico.wordpress.com/2026/11/08/nissiel-o-eulirico-poesia-pensamento-imaginacao/)  
@@ -109,7 +116,7 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
    Apresentação filosófica e estrutural: [WordPress](https://nissieloeulirico.wordpress.com/pensamento-e-organizacao-da-obra/)  
    Fonte documental: [PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md](PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md) · [Edição de leitura na biblioteca digital](https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/pensamento-e-organizacao-da-obra.html)
 
-## 7. Memórias de composição
+## 8. Memórias de composição
 
 1. **Em Branco...**  
    Registro de origem e processo criativo: [WordPress — Entrelinhas](https://nissieloeulirico.wordpress.com/2026/11/15/em-branco-memorias-de-composicao/)  
@@ -155,7 +162,7 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
     Registro de origem e processo criativo: [WordPress — Entrelinhas](https://nissieloeulirico.wordpress.com/2026/11/22/sangro-letras-memoria-de-um-poema-em-construcao/)  
     Arquivo-fonte: [entrelinhas/sangro-letras.md](entrelinhas/sangro-letras.md). A Versão 1 preserva o primeiro registro do poema, apresentado pelo autor em 22/11/2026.
 
-## 8. Obras publicadas em outras plataformas
+## 9. Obras publicadas em outras plataformas
 
 **Coração — Quatro movimentos, um só pulsar**  
 Livro de poesia de **Nissiel, O Eulírico**, publicado em edição impressa e e-book pela [PerSe — página oficial e compra](https://www.perse.com.br/detalhes_produto-autor.php?cod_produto=20604). A edição definitiva integral também está disponível gratuitamente em [PDF para leitura e download](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao_nissiel_o_eulirico_edicao_definitiva.pdf).  
