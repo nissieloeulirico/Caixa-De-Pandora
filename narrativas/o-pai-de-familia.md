@@ -72,7 +72,7 @@
 
 ¹⁹ “Cuidai das minhas crianças, se há um Deus, fazei por eles o que eu não podia. Entregai um pai de verdade à minha família. E que esta maldição, pelo amor dele, seja extinguida; e que o cão do inferno, que me tira a vida, a tudo impotente assista.”
 
-²⁰ Sua visão turvava-se, enquanto o animal em sua carne se saciava.
+²⁰ Sua visão turvava-se, enquanto o pai faminto caiu, e qual animal em sua carne se saciava.
 
 ²¹ Pois, incapaz de esperar que a morte lhe desse fim, aquele monstro já a devorava.
 
@@ -130,7 +130,7 @@
 
 ¹³ As lágrimas da menina caíam, enquanto o machado novamente se erguia, desta vez contra o demônio que dormia e que não aceitava a barriga vazia.
 
-¹⁴ Um grito de fúria se ouvia, e de sangue o menino se tingia, até que as mãos cansadas e os olhos de água o abateram. E, no fim, foi ele quem caiu.
+¹⁴ Um grito de fúria se ouvia, e de sangue o menino se tingia, até que as mãos cansadas e os olhos de água o abateram. E, no fim, o menino caiu.
 
 ¹⁵ “Igual a mim, tu serás, e escassas as cascas se tornarão, pois não sustentam, apenas enganam… Só então entenderás que a fome não é nossa amiga, pois cobrará tudo, e este machado te encontrará novamente quando chegar o dia. Pois o pai é que tem que ter a força da vida. Eis que até o fim, essa maldição seguirá nossa família.”
 
@@ -168,7 +168,7 @@
 
 ¹⁴ Feliz, o menino/homem correu, pra dar as boas-novas a quem voltava depois de um vão dia de trabalho… mas… sem…
 
-¹⁵ “…O perdi, mas no fim, era só um braço. Só um braço.”
+¹⁵ “…O perdi, mas no fim, era só o antebraço. Só um braço.”
 
 ¹⁶ O homem, mesmo assim, sorriu, finalmente feliz por ver o vigor que pra si um dia desejara, na face do filho que tanto amava, enquanto, escondida… a mãe chorava.
 
@@ -176,7 +176,7 @@
 
 ¹ Eis que a rotina se mantinha como sempre, embora agora o pai se encontrasse feliz e a mãe abatida, como se trocassem de papéis, como dois amantes que se amam, mas não se entendiam.
 
-² O filho vigoroso, sentado a varanda a esperar, viu aves sobrevoar sua casa, semente choviam e ele se pôs a colhe-las, e planta-las naquele lugar. Cavando a terra, as escondia, pra que a floresta voltasse a florescer mais um dia.
+² O filho vigoroso, sentado a varanda a esperar, viu aves que no bico semente traziam, sua casa sobrevoar, os grãos choviam e ele se pôs a colhe-los, e planta-los naquele lugar. Cavando a terra, as escondia, pra que a floresta voltasse a florescer. Pois a maldição que atormentava suas vidas, finalmente havia sido rompida. Mas, infelizmente... Eles não entendiam.
 
 ³ Enquanto seu pai na caça se mantinha, perdeu um braço inteiro, depois o outro, em 4 semanas, dias que ficavam pra trás e à frente não seguiam. E assim a mesa já não se encontrava vazia.
 
@@ -184,7 +184,7 @@
 
 ⁵ E assim o abismo ganhava nome e sobrenome.
 
-⁶ “Eis Hoshea, meu amado, O Pai de Família. Da minha família.”
+⁶ “Eis  João Hoshea, meu amado, O Pai de Família. Da minha família.”
 
 ⁷ Era o que Lielma Maria dizia, quando em uma carroça, na sexta semana, o trazia. Pois, na sétima, o pai repousou, e já não se via.
 
