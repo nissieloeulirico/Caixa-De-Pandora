@@ -2,6 +2,8 @@
 
 *Conto em cinco tempos · Nissiel, O Eulírico*
 
+> **Advertência:** Este conto não contém violência gráfica, mas apresenta linguagem bruta e aborda situações emocionalmente pesadas. Não é recomendado para pessoas de estômago fraco.
+
 ![Capa de O Pai de Família](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/o-pai-de-familia-capa.webp)
 
 ## TEMPO 1
