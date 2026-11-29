@@ -72,3 +72,9 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 - Cada registro contém `accessKey`, identificador textual no formato `NISSIEL:OBRA:...`. A chave localiza a obra no índice; não é senha nem substitui a URL da fonte.
 - Procedimento: abrir Sofia, localizar a chave no índice, consultar a fonte textual indicada e citar título, chave e URL específica.
 - Regra inviolável: não inventar versos, não completar lacunas, não aprofundar nem expandir a composição por iniciativa própria. Preservar a voz, a grafia, a pontuação, a ordem e as ambiguidades deliberadas.
+
+
+## Narrativas
+- O Pai de Família — conto em cinco Tempos: https://nissieloeulirico.com.br/narrativas/contos/o-pai-de-familia/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/narrativas/o-pai-de-familia.md
+- Chave hermenêutica: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/chaves-de-leitura/o-pai-de-familia.md
