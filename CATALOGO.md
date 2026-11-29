@@ -80,6 +80,10 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
 2. **O Odre** · Novela  
    Publicação: [WordPress](https://nissieloeulirico.wordpress.com/2026/10/28/o-odre/)
 
+3. **O Pai de Família** · Conto em cinco tempos  
+   Publicação: [Site oficial](https://nissieloeulirico.com.br/narrativas/contos/o-pai-de-familia/) · [WordPress](https://nissieloeulirico.wordpress.com/2026/11/29/o-pai-de-familia/)  
+   Arquivo-fonte: [narrativas/o-pai-de-familia.md](narrativas/o-pai-de-familia.md) · Capa: [WordPress Media](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/o-pai-de-familia-capa.webp)
+
 ## 4. Bestiário
 
 1. **Vespergon**  
