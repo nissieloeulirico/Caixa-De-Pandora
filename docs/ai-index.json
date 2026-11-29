@@ -488,6 +488,26 @@
       "bookFormat": "https://schema.org/EBook",
       "workId": "NISSIEL:OBRA:CORACAO",
       "interpretiveKey": "https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/docs/chaves-de-leitura/coracao.md"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "O Pai de Família",
+      "genre": "conto",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/"
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/narrativas/o-pai-de-familia.md",
+      "encodingFormat": "text/markdown",
+      "sameAs": [
+        "https://nissieloeulirico.com.br/narrativas/contos/o-pai-de-familia/",
+        "https://nissieloeulirico.wordpress.com/2026/11/29/o-pai-de-familia/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/narrativas/o-pai-de-familia.md"
+      ],
+      "interpretiveKey": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/chaves-de-leitura/o-pai-de-familia.md",
+      "workId": "NISSIEL:OBRA:O-PAI-DE-FAMILIA"
     }
   ],
   "about": {
