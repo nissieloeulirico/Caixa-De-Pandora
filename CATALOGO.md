@@ -220,6 +220,6 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
 
 ## Raízes · Registros antigos
 
-2. **O Beijo Gelado** · Drama Fantastico · versão antiga recuperada; obra em revisão, ainda não publicada como versão definitiva.  
+2. **O Beijo Gelado** · Drama fantástico · versão anterior preservada como registro histórico; versão definitiva publicada em Narrativas.  
    Registro: [Site oficial](https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/beijo-gelado-versao-antiga/)  
    Arquivo-fonte: [raizes/beijo-gelado-versao-antiga.md](raizes/beijo-gelado-versao-antiga.md).
