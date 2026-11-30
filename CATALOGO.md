@@ -62,6 +62,8 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
     Arquivo-fonte: [poemas/borboletinha.md](poemas/borboletinha.md) · [Edição digital](docs/obras/borboletinha.html)
 
 12. **Sangro Letras** · Poema definitivo (102 versículos)  
+   ![Capa de Sangro Letras](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/sangro-letras-capa.jpg)  
+
    Publicação: [Site oficial](https://nissieloeulirico.com.br/poemas/sangro-letras/) · [WordPress](https://nissieloeulirico.wordpress.com/2026/11/22/sangro-letras/)  
    Arquivo-fonte definitivo: [poemas/sangro-letras.md](poemas/sangro-letras.md) · [Chave hermenêutica](docs/chaves-de-leitura/sangro-letras.md). Os registros das versões iniciais permanecem preservados em [entrelinhas/sangro-letras.md](entrelinhas/sangro-letras.md).
 
