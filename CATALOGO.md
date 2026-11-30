@@ -216,6 +216,6 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
 
 ## Raízes · Registros antigos
 
-2. **A Declaração** · Drama Fantastico · versão antiga recuperada; obra em revisão, ainda não publicada como versão definitiva.  
-   Registro: [Site oficial](https://nissieloeulirico.com.br/raiz/a-declaracao-versao-antiga/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/a-declaracao-versao-antiga/)  
-   Arquivo-fonte: [raizes/a-declaracao-versao-antiga.md](raizes/a-declaracao-versao-antiga.md).
+2. **O Beijo Gelado** · Drama Fantastico · versão antiga recuperada; obra em revisão, ainda não publicada como versão definitiva.  
+   Registro: [Site oficial](https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/beijo-gelado-versao-antiga/)  
+   Arquivo-fonte: [raizes/beijo-gelado-versao-antiga.md](raizes/beijo-gelado-versao-antiga.md).
