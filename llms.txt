@@ -78,6 +78,8 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 - O Beijo Gelado — drama fantástico: https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/
 - WordPress: https://nissieloeulirico.wordpress.com/narrativas/o-beijo-gelado/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/narrativas/o-beijo-gelado.md
+- Memória de construção: https://nissieloeulirico.com.br/entrelinhas/o-beijo-gelado-memoria-de-construcao/
+- Fonte da memória: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/entrelinhas/o-beijo-gelado-memoria.md
 - O Pai de Família — conto em cinco Tempos: https://nissieloeulirico.com.br/narrativas/contos/o-pai-de-familia/
 - O Pai de Família — conto em cinco Tempos: https://nissieloeulirico.com.br/narrativas/contos/o-pai-de-familia/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/narrativas/o-pai-de-familia.md
@@ -90,7 +92,9 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 - WordPress: https://nissieloeulirico.wordpress.com/raiz/pai-de-familia-versao-antiga/
 
 
-## Raízes · Registros antigos
-- O Beijo Gelado — versão anterior preservada como registro histórico: https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/
-- Versão definitiva — Narrativas: https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/
-- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/beijo-gelado-versao-antiga.md
+
+
+## Entrelinhas · Memórias de composição
+- O Beijo Gelado — Memória de construção: https://nissieloeulirico.com.br/entrelinhas/o-beijo-gelado-memoria-de-construcao/
+- WordPress: https://nissieloeulirico.wordpress.com/entrelinhas/o-beijo-gelado-memoria-de-construcao/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/entrelinhas/o-beijo-gelado-memoria.md
