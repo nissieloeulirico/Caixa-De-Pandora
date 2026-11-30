@@ -546,11 +546,13 @@
       "url": "https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/",
       "encodingFormat": "text/html",
       "sameAs": [
+        "https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/",
         "https://nissieloeulirico.wordpress.com/narrativas/o-beijo-gelado/",
         "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/narrativas/o-beijo-gelado.md",
         "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/narrativas/o-beijo-gelado.md"
       ],
-      "workId": "NISSIEL:OBRA:O-BEIJO-GELADO"
+      "workId": "NISSIEL:OBRA:O-BEIJO-GELADO",
+      "productionMemory": "https://nissieloeulirico.com.br/entrelinhas/o-beijo-gelado-memoria-de-construcao/"
     },
     {
       "@type": "CreativeWork",
@@ -601,6 +603,29 @@
         "@type": "CreativeWork",
         "name": "Im-Perfeição",
         "url": "https://nissieloeulirico.com.br/2026/10/31/im-perfeicao/"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "O Beijo Gelado — Memória de construção",
+      "genre": "memória de composição",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/"
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://nissieloeulirico.com.br/entrelinhas/o-beijo-gelado-memoria-de-construcao/",
+      "encodingFormat": "text/html",
+      "sameAs": [
+        "https://nissieloeulirico.wordpress.com/entrelinhas/o-beijo-gelado-memoria-de-construcao/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/entrelinhas/o-beijo-gelado-memoria.md",
+        "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/entrelinhas/o-beijo-gelado-memoria.md"
+      ],
+      "about": {
+        "@type": "CreativeWork",
+        "name": "O Beijo Gelado",
+        "url": "https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/"
       }
     }
   ],
