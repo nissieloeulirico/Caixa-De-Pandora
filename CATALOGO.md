@@ -185,6 +185,11 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
     Registro de origem e processo criativo: [WordPress — Entrelinhas](https://nissieloeulirico.wordpress.com/2026/11/30/entrelinhas-era-uma-vez-o-pai-de-familia/) · [Site oficial](https://nissieloeulirico.com.br/2026/11/30/entrelinhas-era-uma-vez-o-pai-de-familia/)  
     Arquivo-fonte: [entrelinhas/era-uma-vez-e-o-pai-de-familia.md](entrelinhas/era-uma-vez-e-o-pai-de-familia.md). O texto reúne as duas narrativas em uma única memória autoral.
 
+
+12. **O Beijo Gelado — Memória de construção**  
+   Registro de uma versão anterior e do percurso da narrativa: [Site oficial — Entrelinhas](https://nissieloeulirico.com.br/entrelinhas/o-beijo-gelado-memoria-de-construcao/) · [WordPress — Entrelinhas](https://nissieloeulirico.wordpress.com/entrelinhas/o-beijo-gelado-memoria-de-construcao/)  
+   Arquivo-fonte: [entrelinhas/o-beijo-gelado-memoria.md](entrelinhas/o-beijo-gelado-memoria.md).
+
 ## 9. Obras publicadas em outras plataformas
 
 **Coração — Quatro movimentos, um só pulsar**  
@@ -232,6 +237,3 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
 
 ## Raízes · Registros antigos
 
-2. **O Beijo Gelado** · Drama fantástico · versão anterior preservada como registro histórico; versão definitiva publicada em Narrativas.  
-   Registro: [Site oficial](https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/beijo-gelado-versao-antiga/)  
-   Arquivo-fonte: [raizes/beijo-gelado-versao-antiga.md](raizes/beijo-gelado-versao-antiga.md).
