@@ -627,6 +627,35 @@
         "name": "O Beijo Gelado",
         "url": "https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/"
       }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "O Beijo Gelado — primeira versão",
+      "genre": "primeira versão preservada",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/"
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/",
+      "encodingFormat": "text/html",
+      "sameAs": [
+        "https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/",
+        "https://nissieloeulirico.wordpress.com/raiz/o-beijo-gelado-primeira-versao/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/raizes/beijo-gelado-versao-antiga.md",
+        "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/beijo-gelado-versao-antiga.md"
+      ],
+      "about": {
+        "@type": "CreativeWork",
+        "name": "O Beijo Gelado",
+        "url": "https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/"
+      },
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Raízes",
+        "url": "https://nissieloeulirico.com.br/raiz/"
+      }
     }
   ],
   "about": {
