@@ -205,3 +205,10 @@ ISBN do e-book: **978-65-02-53759-6** (identificador da edição digital; a edi�
 - Índice textual: [llms.txt](llms.txt).
 
 Esses documentos complementam o catálogo. Em caso de divergência, consulte a fonte textual da obra e informe a divergência; não combine versões silenciosamente.
+
+
+## 10. Raízes · Registros antigos
+
+1. **Pai de Família** · Versão antiga recuperada (Drama Dark)  
+   Registro preservado no acervo Raízes: [Site oficial](https://nissieloeulirico.com.br/raiz/pai-de-familia-versao-antiga/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/pai-de-familia-versao-antiga/)  
+   Arquivo-fonte: [raizes/pai-de-familia-versao-antiga.md](raizes/pai-de-familia-versao-antiga.md). Texto preservado sem revisão; foram removidas apenas as duplicações acidentais do material recebido.
