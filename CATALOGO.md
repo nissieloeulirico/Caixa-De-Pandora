@@ -180,6 +180,11 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
     Registro de origem e processo criativo: [WordPress — Entrelinhas](https://nissieloeulirico.wordpress.com/2026/11/22/sangro-letras-memoria-de-um-poema-em-construcao/)  
     Arquivo-fonte: [entrelinhas/sangro-letras.md](entrelinhas/sangro-letras.md). A Versão 1 preserva o primeiro registro do poema, apresentado pelo autor em 22/11/2026.
 
+
+12. **Era Uma Vez & O Pai de Família** · Memória conjunta de composição  
+    Registro de origem e processo criativo: [WordPress — Entrelinhas](https://nissieloeulirico.wordpress.com/2026/11/30/entrelinhas-era-uma-vez-o-pai-de-familia/) · [Site oficial](https://nissieloeulirico.com.br/2026/11/30/entrelinhas-era-uma-vez-o-pai-de-familia/)  
+    Arquivo-fonte: [entrelinhas/era-uma-vez-e-o-pai-de-familia.md](entrelinhas/era-uma-vez-e-o-pai-de-familia.md). O texto reúne as duas narrativas em uma única memória autoral.
+
 ## 9. Obras publicadas em outras plataformas
 
 **Coração — Quatro movimentos, um só pulsar**  
