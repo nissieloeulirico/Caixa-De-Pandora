@@ -297,6 +297,30 @@
     },
     {
       "@type": "CreativeWork",
+      "name": "Sangro Letras",
+      "genre": "poema",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-3172-7743"
+        ]
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/poemas/sangro-letras.md",
+      "encodingFormat": "text/markdown",
+      "sameAs": [
+        "https://nissieloeulirico.com.br/poemas/sangro-letras/",
+        "https://nissieloeulirico.wordpress.com/2026/11/22/sangro-letras/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/poemas/sangro-letras.md"
+      ],
+      "interpretiveKey": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/chaves-de-leitura/sangro-letras.md",
+      "productionMemory": "https://nissieloeulirico.wordpress.com/2026/11/22/sangro-letras-memoria-de-um-poema-em-construcao/",
+      "workId": "NISSIEL:OBRA:SANGRO-LETRAS"
+    },
+    {
+      "@type": "CreativeWork",
       "name": "SALMO DE NISSIEL",
       "genre": "salmo",
       "author": {
