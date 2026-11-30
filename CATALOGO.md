@@ -237,3 +237,7 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
 
 ## Raízes · Registros antigos
 
+2. **O Beijo Gelado** · Primeira versão preservada (Drama fantástico)  
+   Registro de origem: [Site oficial — Raiz](https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/) · [WordPress — Raiz](https://nissieloeulirico.wordpress.com/raiz/o-beijo-gelado-primeira-versao/)  
+   Arquivo-fonte: [raizes/beijo-gelado-versao-antiga.md](raizes/beijo-gelado-versao-antiga.md). Texto recuperado do histórico e mantido sem revisão.
+
