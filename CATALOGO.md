@@ -212,3 +212,10 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
 1. **Pai de Família** · Versão antiga recuperada (Drama Dark)  
    Registro preservado no acervo Raízes: [Site oficial](https://nissieloeulirico.com.br/raiz/pai-de-familia-versao-antiga/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/pai-de-familia-versao-antiga/)  
    Arquivo-fonte: [raizes/pai-de-familia-versao-antiga.md](raizes/pai-de-familia-versao-antiga.md). Texto preservado sem revisão; foram removidas apenas as duplicações acidentais do material recebido.
+
+
+## Raízes · Registros antigos
+
+2. **A Declaração** · Drama Fantastico · versão antiga recuperada; obra em revisão, ainda não publicada como versão definitiva.  
+   Registro: [Site oficial](https://nissieloeulirico.com.br/raiz/a-declaracao-versao-antiga/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/a-declaracao-versao-antiga/)  
+   Arquivo-fonte: [raizes/a-declaracao-versao-antiga.md](raizes/a-declaracao-versao-antiga.md).
