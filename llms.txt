@@ -98,3 +98,10 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 - O Beijo Gelado — Memória de construção: https://nissieloeulirico.com.br/entrelinhas/o-beijo-gelado-memoria-de-construcao/
 - WordPress: https://nissieloeulirico.wordpress.com/entrelinhas/o-beijo-gelado-memoria-de-construcao/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/entrelinhas/o-beijo-gelado-memoria.md
+
+
+## Raízes · Primeira versão preservada
+- O Beijo Gelado — primeira versão, registro de origem: https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/beijo-gelado-versao-antiga.md
+- Memória de construção em Entrelinhas: https://nissieloeulirico.com.br/entrelinhas/o-beijo-gelado-memoria-de-construcao/
+- Versão definitiva em Narrativas: https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/
