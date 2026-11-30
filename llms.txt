@@ -91,5 +91,6 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 
 
 ## Raízes · Registros antigos
-- O Beijo Gelado — Drama Fantastico; versão antiga recuperada; obra em revisão: https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/
+- O Beijo Gelado — versão anterior preservada como registro histórico: https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/
+- Versão definitiva — Narrativas: https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/beijo-gelado-versao-antiga.md
