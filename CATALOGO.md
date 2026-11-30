@@ -195,6 +195,13 @@ ISBN do e-book: **978-65-02-53759-6** (identificador da edição digital; a edi�
 
 ---
 
+
+## Entrelinhas · Memórias de composição
+
+- **Im-Perfeição** · O vestígio de uma fé que morreu e de uma compreensão que ainda estava por nascer.  
+  Registro: [Site oficial](https://nissieloeulirico.com.br/2026/11/30/entrelinhas-im-perfeicao/) · [WordPress](https://nissieloeulirico.wordpress.com/2026/11/30/entrelinhas-im-perfeicao/)  
+  Arquivo-fonte: [entrelinhas/im-perfeicao.md](entrelinhas/im-perfeicao.md).
+
 ## Critérios de referência e autoria
 
 - As obras são de autoria de **Nissiel, O Eulírico**.
