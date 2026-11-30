@@ -94,6 +94,10 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
    Publicação: [Site oficial](https://nissieloeulirico.com.br/narrativas/contos/o-pai-de-familia/) · [WordPress](https://nissieloeulirico.wordpress.com/2026/11/29/o-pai-de-familia/)  
    Arquivo-fonte: [narrativas/o-pai-de-familia.md](narrativas/o-pai-de-familia.md) · [Chave hermenêutica](docs/chaves-de-leitura/o-pai-de-familia.md) · Capa: [WordPress Media](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/o-pai-de-familia-capa.webp)
 
+4. **O Beijo Gelado** · Drama fantástico  
+   Publicação: [Site oficial](https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/) · [WordPress](https://nissieloeulirico.wordpress.com/narrativas/o-beijo-gelado/)  
+   Arquivo-fonte: [narrativas/o-beijo-gelado.md](narrativas/o-beijo-gelado.md) · [Edição digital](https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/)
+
 ## 4. Bestiário
 
 1. **Vespergon**  
