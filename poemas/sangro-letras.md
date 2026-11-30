@@ -1,5 +1,3 @@
-![Capa de Sangro Letras](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/sangro-letras-capa.jpg)
-
 # SANGRO LETRAS
 
 ¹ Sangro letras,
