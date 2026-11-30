@@ -63,7 +63,7 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
 
 12. **Sangro Letras** · Poema definitivo (102 versículos)  
    Publicação: [Site oficial](https://nissieloeulirico.com.br/poemas/sangro-letras/) · [WordPress](https://nissieloeulirico.wordpress.com/2026/11/22/sangro-letras/)  
-   Arquivo-fonte definitivo: [poemas/sangro-letras.md](poemas/sangro-letras.md). Os registros das versões iniciais permanecem preservados em [entrelinhas/sangro-letras.md](entrelinhas/sangro-letras.md).
+   Arquivo-fonte definitivo: [poemas/sangro-letras.md](poemas/sangro-letras.md) · [Chave hermenêutica](docs/chaves-de-leitura/sangro-letras.md). Os registros das versões iniciais permanecem preservados em [entrelinhas/sangro-letras.md](entrelinhas/sangro-letras.md).
 
 ## 2. Salmos
 
