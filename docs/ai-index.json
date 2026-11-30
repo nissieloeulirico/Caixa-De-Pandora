@@ -551,6 +551,35 @@
         "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/narrativas/o-beijo-gelado.md"
       ],
       "workId": "NISSIEL:OBRA:O-BEIJO-GELADO"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "ENTRELINHAS — Era Uma Vez & O Pai de Família",
+      "genre": "memória de composição",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/"
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://nissieloeulirico.com.br/2026/11/30/entrelinhas-era-uma-vez-o-pai-de-familia/",
+      "encodingFormat": "text/html",
+      "sameAs": [
+        "https://nissieloeulirico.wordpress.com/2026/11/30/entrelinhas-era-uma-vez-o-pai-de-familia/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/entrelinhas/era-uma-vez-e-o-pai-de-familia.md"
+      ],
+      "about": [
+        {
+          "@type": "CreativeWork",
+          "name": "Era Uma Vez",
+          "url": "https://nissieloeulirico.com.br/narrativas/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "O Pai de Família",
+          "url": "https://nissieloeulirico.com.br/narrativas/contos/o-pai-de-familia/"
+        }
+      ]
     }
   ],
   "about": {
