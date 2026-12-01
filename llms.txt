@@ -33,7 +33,7 @@
 ## Publicação de referência
 - Livro: Coração — Quatro movimentos, um só pulsar.
 - Página do livro: https://nissieloeulirico.github.io/coracao-livro-nissiel-o-eulirico/
-- PDF integral: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao_nissiel_o_eulirico_edicao_definitiva.pdf
+- PDF integral: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao-nissiel-o-eulirico-ebook-gratuito.pdf
 - DOI: https://doi.org/10.5281/zenodo.24296793
 
 ## Acesso por máquina
@@ -111,4 +111,6 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 - Apresentação da coleção: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/README.md
 - Primeira obra publicada — Coração: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/coracao.md
 - Página oficial de Coração: https://nissieloeulirico.com.br/coracao-livro-nissiel-o-eulirico/
-- E-book integral gratuito: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao_nissiel_o_eulirico_edicao_definitiva.pdf
+- E-book integral gratuito: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao-nissiel-o-eulirico-ebook-gratuito.pdf
+
+- Edição física impressa no Clube de Autores: https://clubedeautores.com.br/livro/coracao-2
