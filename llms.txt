@@ -110,3 +110,9 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 - Apresentação da coleção: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/README.md
 - Primeira obra publicada — Coração: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/coracao.md
 - Página oficial de Coração: https://nissieloeulirico.com.br/coracao-livro-nissiel-o-eulirico/
+
+
+## Entrelinhas · Memória conjunta de composição
+- Anjo Rebelde & Dá-me o Teu... e o Meu te Darei — dois poemas, uma origem e duas manifestações do desejo: https://nissieloeulirico.com.br/2026/12/01/anjo-rebelde-da-me-o-teu-e-o-meu-te-darei/
+- WordPress: https://nissieloeulirico.wordpress.com/2026/12/01/anjo-rebelde-da-me-o-teu-e-o-meu-te-darei/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/entrelinhas/anjo-rebelde-e-da-me-o-teu-e-o-meu-te-darei.md
