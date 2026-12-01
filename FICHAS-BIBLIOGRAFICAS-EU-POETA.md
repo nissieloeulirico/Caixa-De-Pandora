@@ -6,7 +6,7 @@
 **Natureza do documento:** controle bibliográfico editorial  
 **Estado:** ficha de planejamento; os dados ainda não confirmados permanecem expressamente em aberto.
 
-Este documento organiza a identificação bibliográfica das três partes previstas para a coleção **Eu, Poeta**. Não substitui a ficha catalográfica, o ISBN, o registro de direitos autorais ou os metadados finais de cada publicação.
+Este documento organiza a identificação bibliográfica das três partes previstas para a coleção **Eu, Poeta**. A [página de apresentação da coleção na Caixa de Pandora](colecoes/eu-poeta/README.md) reúne sua apresentação e conduz às páginas individuais das obras. Não substitui a ficha catalográfica, o ISBN, o registro de direitos autorais ou os metadados finais de cada publicação.
 
 ---
 
