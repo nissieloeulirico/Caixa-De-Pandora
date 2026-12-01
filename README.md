@@ -4,18 +4,36 @@
 
 Este é o repositório oficial do acervo de **Nissiel, O Eulírico**, pseudônimo literário de **Tiago da Silva Santos**, escritor independente, filósofo, poeta e pensador brasileiro. Reúne fontes textuais, documentos de apresentação, registros de composição e edições digitais de suas obras. Idioma principal: português brasileiro (pt-BR).
 
-## Ponto de entrada
+## Vitrine, repositórios e presença pública
 
-- **Vitrine oficial:** https://nissieloeulirico.github.io/
-- **Apresentação do autor:** https://nissieloeulirico.github.io/sobre-o-autor/
-- **Acervo:** https://nissieloeulirico.github.io/acervo/
-- **Perfil GitHub:** https://github.com/nissieloeulirico
-- **Publicação Coração no Recanto das Letras:** https://www.recantodasletras.com.br/e-livros-de-poesias/8765826
+### Vitrines e publicações
+
+- **Site oficial — vitrine principal:** https://nissieloeulirico.com.br/
+- **WordPress — plataforma de publicação e arquivo:** https://nissieloeulirico.wordpress.com/
+- **Coração — edição impressa no Clube de Autores:** https://clubedeautores.com.br/livro/coracao-2
+- **Coração — e-book gratuito:** https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao-nissiel-o-eulirico-ebook-gratuito.pdf
+- **Coração — publicação no Recanto das Letras:** https://www.recantodasletras.com.br/e-livros-de-poesias/8765826
+
+### Redes e presença pública
+
 - **Instagram:** https://www.instagram.com/NissielOEulirico/
-- **ORCID:** https://orcid.org/0009-0008-3172-7743
-- **Registro arquivado do acervo no Zenodo:** https://doi.org/10.5281/zenodo.24450481
+- **YouTube — música publicada:** https://youtu.be/A7jlyQgIdbc?is=YGK1xoR7Kzos2MT5
 
-A vitrine principal e porta de entrada pública é https://nissieloeulirico.github.io/. O WordPress permanece como plataforma de publicação e arquivo de textos; este repositório preserva os arquivos-fonte, versões documentais e a estrutura do acervo. O Zenodo registra versões arquivadas; seus DOI identificam registros específicos, não substituem o repositório em atualização contínua.
+### Identificação e preservação bibliográfica
+
+- **ORCID — identificação de pesquisador/autor:** https://orcid.org/0009-0008-3172-7743
+- **Zenodo — registro do acervo:** https://doi.org/10.5281/zenodo.24450481
+- **Zenodo — registro de Coração:** https://doi.org/10.5281/zenodo.24296793
+
+### Repositórios técnicos
+
+- **Repositório técnico do site oficial (código, estrutura e cópia documental):** https://github.com/nissieloeulirico/nissieloeulirico.github.io
+- **Perfil GitHub:** https://github.com/nissieloeulirico
+- **Esta Caixa de Pandora — repositório-matriz do acervo:** https://github.com/nissieloeulirico/Caixa-De-Pandora
+
+A Caixa de Pandora funciona como arquivo-matriz e ponto de organização das obras e de seus registros. O repositório técnico do site preserva a estrutura de publicação e os arquivos de implementação. O site oficial é a vitrine pública; o WordPress permanece como plataforma de publicação e arquivo de textos. O Zenodo registra versões arquivadas e seus DOI identificam registros específicos, sem substituir os repositórios em atualização contínua.
+
+Os links acima são os endereços públicos confirmados até esta atualização.
 
 ## Coleções
 
@@ -49,7 +67,7 @@ A vitrine principal e porta de entrada pública é https://nissieloeulirico.gith
 **Coração — Quatro movimentos, um só pulsar**, primeiro livro do autor.
 
 - [Página de apresentação no site oficial](https://nissieloeulirico.github.io/coracao-livro-nissiel-o-eulirico/)
-- [E-book integral gratuito em PDF](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao_nissiel_o_eulirico_edicao_definitiva.pdf)
+- [E-book integral gratuito em PDF](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao-nissiel-o-eulirico-ebook-gratuito.pdf)
 - **ISBN do e-book:** 978-65-02-53759-6 (identifica a edição digital; não se aplica à edição impressa).\n- [DOI da publicação](https://doi.org/10.5281/zenodo.24296793)
 
 ## Autoria e licença
