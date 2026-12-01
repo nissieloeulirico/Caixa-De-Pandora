@@ -1,5 +1,7 @@
 # Eco
 
+![Capa do poema Eco](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/eco-capa.webp)
+
 *Poema definitivo · 72 versículos*
 
 ⁷² Amar-te
