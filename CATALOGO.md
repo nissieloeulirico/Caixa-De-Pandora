@@ -68,6 +68,7 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
    Arquivo-fonte definitivo: [poemas/sangro-letras.md](poemas/sangro-letras.md) · [Chave hermenêutica](docs/chaves-de-leitura/sangro-letras.md). Os registros das versões iniciais permanecem preservados em [entrelinhas/sangro-letras.md](entrelinhas/sangro-letras.md).
 
 13. **Eco** · Poema definitivo (72 versículos)  
+   ![Capa de Eco](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/eco-capa.webp)  
    Publicação: [Site oficial](https://nissieloeulirico.com.br/poemas/eco/) · [WordPress](https://nissieloeulirico.wordpress.com/2026/11/30/eco/)  
    Arquivo-fonte: [poemas/eco.md](poemas/eco.md) · [Chave hermenêutica](docs/chaves-de-leitura/eco.md). A memória de composição permanece preservada em [entrelinhas/eco.md](entrelinhas/eco.md) e no [registro do WordPress — Entrelinhas](https://nissieloeulirico.wordpress.com/2026/11/17/eco-memoria-de-um-poema-em-gestacao/).
 
@@ -95,6 +96,7 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
    Arquivo-fonte: [narrativas/o-pai-de-familia.md](narrativas/o-pai-de-familia.md) · [Chave hermenêutica](docs/chaves-de-leitura/o-pai-de-familia.md) · Capa: [WordPress Media](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/o-pai-de-familia-capa.webp)
 
 4. **O Beijo Gelado** · Drama fantástico  
+   ![Capa de O Beijo Gelado](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/o-beijo-gelado-capa.webp)  
    Publicação: [Site oficial](https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/) · [WordPress](https://nissieloeulirico.wordpress.com/narrativas/o-beijo-gelado/)  
    Arquivo-fonte: [narrativas/o-beijo-gelado.md](narrativas/o-beijo-gelado.md) · [Edição digital](https://nissieloeulirico.com.br/narrativas/o-beijo-gelado/)
 
