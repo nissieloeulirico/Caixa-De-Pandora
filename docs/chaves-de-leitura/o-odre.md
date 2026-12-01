@@ -4,7 +4,7 @@
 
 
 **Autor:** Nissiel, O Eulírico  
-**Gênero:** narrativa poética dialogada, com estrutura dramática, vozes alternadas e elementos de alegoria, aventura e tragédia.  
+**Gênero:** novela poética dialogada, com estrutura dramática, vozes alternadas e elementos de alegoria, aventura e tragédia.  
 **Chave:** NISSIEL:OBRA:O-ODRE  
 **Texto original:** [O Odre](https://nissieloeulirico.wordpress.com/2026/10/28/o-odre/)
 
