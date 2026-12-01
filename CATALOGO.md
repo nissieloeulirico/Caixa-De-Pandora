@@ -212,6 +212,10 @@ ISBN do e-book: **978-65-02-53759-6** (identificador da edição digital; a edi�
 
 
 ## Entrelinhas · Memórias de composição
+- **Anjo Rebelde & Dá-me o Teu... e o Meu te Darei** · Memória conjunta de composição: dois poemas, uma origem e duas manifestações do desejo.  
+  Registro: [Site oficial](https://nissieloeulirico.com.br/2026/12/01/anjo-rebelde-da-me-o-teu-e-o-meu-te-darei/) · [WordPress](https://nissieloeulirico.wordpress.com/2026/12/01/anjo-rebelde-da-me-o-teu-e-o-meu-te-darei/)  
+  Arquivo-fonte: [entrelinhas/anjo-rebelde-e-da-me-o-teu-e-o-meu-te-darei.md](entrelinhas/anjo-rebelde-e-da-me-o-teu-e-o-meu-te-darei.md). O texto registra a origem comum, a separação das composições e a relação entre desejo, necessidade e amor.
+
 
 - **Im-Perfeição** · O vestígio de uma fé que morreu e de uma compreensão que ainda estava por nascer.  
   Registro: [Site oficial](https://nissieloeulirico.com.br/2026/11/30/entrelinhas-im-perfeicao/) · [WordPress](https://nissieloeulirico.wordpress.com/2026/11/30/entrelinhas-im-perfeicao/)  
