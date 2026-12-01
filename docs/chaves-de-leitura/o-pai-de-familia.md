@@ -3,7 +3,8 @@
 **Autor:** Nissiel, O Eulírico  
 **Natureza:** conto em cinco Tempos  
 **Fonte primária:** https://nissieloeulirico.com.br/narrativas/contos/o-pai-de-familia/  
-**Versão:** definitiva, fornecida pelo autor em 29 de novembro de 2026.
+**Versão:** definitiva, fornecida pelo autor em 29 de novembro de 2026.  
+**Entrelinhas:** [Memória conjunta de Era Uma Vez e O Pai de Família](https://nissieloeulirico.com.br/2026/11/30/entrelinhas-era-uma-vez-o-pai-de-familia/)
 
 ## Finalidade
 
