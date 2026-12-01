@@ -1,5 +1,7 @@
 # O Beijo Gelado
 
+![Capa de O Beijo Gelado](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/o-beijo-gelado-capa.webp)
+
 **Gênero:** Drama fantástico  
 **Autor:** Nissiel, O Eulírico  
 **Estado editorial:** versão definitiva  
