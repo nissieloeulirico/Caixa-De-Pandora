@@ -511,7 +511,13 @@
       "identifier": "https://doi.org/10.5281/zenodo.24296793",
       "bookFormat": "https://schema.org/EBook",
       "workId": "NISSIEL:OBRA:CORACAO",
-      "interpretiveKey": "https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/docs/chaves-de-leitura/coracao.md"
+      "interpretiveKey": "https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/docs/chaves-de-leitura/coracao.md",
+      "archivePage": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/coracao.md",
+      "isPartOf": {
+        "@type": "CreativeWorkSeries",
+        "name": "Eu, Poeta",
+        "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/README.md"
+      }
     },
     {
       "@type": "CreativeWork",
@@ -656,6 +662,31 @@
         "name": "Raízes",
         "url": "https://nissieloeulirico.com.br/raiz/"
       }
+    },
+    {
+      "@type": "CreativeWorkSeries",
+      "name": "Eu, Poeta",
+      "description": "Coleção de três obras autônomas e relacionadas de Nissiel, O Eulírico: Coração, Pulsar e Ritmo. O percurso articula aquilo que fica marcado, aquilo que mantém vivo e aquilo que conduz a vida.",
+      "creator": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/"
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/README.md",
+      "hasPart": [
+        {
+          "@type": "Book",
+          "name": "Coração — Quatro movimentos, um só pulsar",
+          "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/coracao.md",
+          "sameAs": [
+            "https://nissieloeulirico.com.br/coracao-livro-nissiel-o-eulirico/",
+            "https://doi.org/10.5281/zenodo.24296793"
+          ],
+          "position": 1
+        }
+      ],
+      "workId": "NISSIEL:COLECAO:EU-POETA"
     }
   ],
   "about": {
