@@ -7,6 +7,7 @@
 **Gênero:** conto alegórico em quatro movimentos, com estrutura fragmentada e narração fabulística.  
 **Chave:** NISSIEL:OBRA:ERA-UMA-VEZ  
 **Texto original:** [Era Uma Vez...](https://nissieloeulirico.wordpress.com/2026/10/29/era-um-vez/)
+**Entrelinhas:** [Memória conjunta de Era Uma Vez e O Pai de Família](https://nissieloeulirico.com.br/2026/11/30/entrelinhas-era-uma-vez-o-pai-de-familia/)
 
 ## Reconto interpretativo
 
