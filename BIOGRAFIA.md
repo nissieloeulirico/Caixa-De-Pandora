@@ -1,4 +1,4 @@
-# Sobre o Autor
+# Quem é Nissiel, O Eulírico?
 
 **Nissiel, O Eulírico** é o pseudônimo literário de **Tiago da Silva Santos**, escritor independente, filósofo, poeta e pensador brasileiro. Nascido em 16 de abril de 2000, em Sergipe, é o filho mais velho de uma família com três irmãos e duas irmãs.
 
