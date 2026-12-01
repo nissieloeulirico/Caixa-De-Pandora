@@ -37,7 +37,7 @@ Comece pelo [Portal Sofia](https://nissieloeulirico.com.br/sofia/), guia técnic
 - Leitura direta do catálogo em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/CATALOGO.md
 - Leitura direta da biografia em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/BIOGRAFIA.md
 
-- Índice estruturado: https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/ai-index.json
+- Índice estruturado: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/ai-index.json
 - Biblioteca digital: https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/
 - Catálogo: https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/CATALOGO.md
 - Repositório: https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-
