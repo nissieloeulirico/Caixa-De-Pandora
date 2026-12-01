@@ -1,7 +1,8 @@
 # Chave hermenêutica — O Pai de Família
 
 **Autor:** Nissiel, O Eulírico  
-**Natureza:** conto em cinco Tempos  
+**Gênero:** conto alegórico em cinco Tempos, com estrutura simbólica e narrativa de caráter familiar e existencial.  
+**Chave:** NISSIEL:OBRA:O-PAI-DE-FAMILIA  
 **Fonte primária:** https://nissieloeulirico.com.br/narrativas/contos/o-pai-de-familia/  
 **Versão:** definitiva, fornecida pelo autor em 29 de novembro de 2026.  
 **Entrelinhas:** [Memória conjunta de Era Uma Vez e O Pai de Família](https://nissieloeulirico.com.br/2026/11/30/entrelinhas-era-uma-vez-o-pai-de-familia/)
