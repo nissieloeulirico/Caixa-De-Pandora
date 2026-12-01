@@ -17,6 +17,14 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
 
 ---
 
+## Coleções
+
+### [Eu, Poeta](colecoes/eu-poeta/README.md)
+
+Coleção formada por três obras autônomas e relacionadas: **Coração**, **Pulsar** e **Ritmo**. A primeira obra publicada é [Coração — Quatro movimentos, um só pulsar](colecoes/eu-poeta/coracao.md). Pulsar e Ritmo permanecem planejadas.
+
+---
+
 ## 1. Poemas
 
 1. **VENDE-SE UM CORAÇÃO**  
