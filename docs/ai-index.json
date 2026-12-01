@@ -714,6 +714,42 @@
         }
       ],
       "workId": "NISSIEL:COLECAO:EU-POETA"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Anjo Rebelde & Dá-me o Teu... e o Meu te Darei",
+      "genre": "memória conjunta de composição",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/"
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://nissieloeulirico.com.br/2026/12/01/anjo-rebelde-da-me-o-teu-e-o-meu-te-darei/",
+      "encodingFormat": "text/html",
+      "sameAs": [
+        "https://nissieloeulirico.wordpress.com/2026/12/01/anjo-rebelde-da-me-o-teu-e-o-meu-te-darei/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/entrelinhas/anjo-rebelde-e-da-me-o-teu-e-o-meu-te-darei.md",
+        "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/entrelinhas/anjo-rebelde-e-da-me-o-teu-e-o-meu-te-darei.md"
+      ],
+      "about": [
+        {
+          "@type": "CreativeWork",
+          "name": "Anjo Rebelde",
+          "url": "https://nissieloeulirico.com.br/2026/10/28/anjo-rebelde/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Dá-me o Teu... e o Meu te Darei",
+          "url": "https://nissieloeulirico.com.br/2026/10/31/dai-me-o-teu/"
+        }
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Entrelinhas",
+        "url": "https://nissieloeulirico.com.br/entrelinhas/"
+      },
+      "workId": "NISSIEL:MEMORIA:ANJO-REBELDE-DA-ME-O-TEU"
     }
   ],
   "about": {
