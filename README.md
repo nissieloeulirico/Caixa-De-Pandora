@@ -19,7 +19,6 @@ Este é o repositório oficial do acervo de **Nissiel, O Eulírico**, pseudônim
 ### Identificação e preservação bibliográfica
 
 - **ORCID — identificação de pesquisador/autor:** https://orcid.org/0009-0008-3172-7743
-- **Zenodo — registro de Coração:** https://doi.org/10.5281/zenodo.24296793
 
 ### Repositórios técnicos
 
@@ -34,7 +33,6 @@ Os links acima são os endereços públicos confirmados até esta atualização.
 ## Coleções
 
 - **[Eu, Poeta](colecoes/eu-poeta/README.md):** apresentação da coleção e acesso às páginas individuais de suas obras. O PDF gratuito e as informações da edição impressa de *Coração* ficam reunidos na página da própria coleção.
-  - [Coração — Quatro movimentos, um só pulsar](colecoes/eu-poeta/coracao.md): primeira obra publicada da coleção.
 
 ## Comece pelo assunto
 
