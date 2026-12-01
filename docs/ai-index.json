@@ -367,7 +367,7 @@
     {
       "@type": "CreativeWork",
       "name": "Era Uma Vez...",
-      "genre": "narrativa",
+      "genre": "conto alegórico",
       "author": {
         "@type": "Person",
         "name": "Nissiel, O Eulírico",
@@ -391,7 +391,7 @@
     {
       "@type": "CreativeWork",
       "name": "O Odre",
-      "genre": "narrativa",
+      "genre": "novela poética dialogada",
       "author": {
         "@type": "Person",
         "name": "Nissiel, O Eulírico",
@@ -568,7 +568,7 @@
     {
       "@type": "CreativeWork",
       "name": "O Beijo Gelado",
-      "genre": "drama fantástico",
+      "genre": "novela curta / drama fantástico",
       "author": {
         "@type": "Person",
         "name": "Nissiel, O Eulírico",
