@@ -17,6 +17,11 @@ Este é o repositório oficial do acervo de **Nissiel, O Eulírico**, pseudônim
 
 A vitrine principal e porta de entrada pública é https://nissieloeulirico.github.io/. O WordPress permanece como plataforma de publicação e arquivo de textos; este repositório preserva os arquivos-fonte, versões documentais e a estrutura do acervo. O Zenodo registra versões arquivadas; seus DOI identificam registros específicos, não substituem o repositório em atualização contínua.
 
+## Coleções
+
+- **[Eu, Poeta](colecoes/eu-poeta/README.md):** apresentação da coleção e acesso às páginas individuais de suas obras.
+  - [Coração — Quatro movimentos, um só pulsar](colecoes/eu-poeta/coracao.md): primeira obra publicada da coleção.
+
 ## Comece pelo assunto
 
 - **[CATALOGO.md](CATALOGO.md):** índice das obras e links para suas publicações.
@@ -33,7 +38,7 @@ A vitrine principal e porta de entrada pública é https://nissieloeulirico.gith
 - `poemas/`: fontes dos poemas em Markdown.
 - `narrativas/`: fontes de contos e narrativas.
 - `entrelinhas/`: memórias de composição, mantidas separadas das obras.
-- `docs/`: edições HTML de leitura, índices e arquivos de apoio.
+- `colecoes/`: páginas de apresentação das coleções e registros individuais de suas obras.\n- `docs/`: edições HTML de leitura, índices e arquivos de apoio.
 - `BIOGRAFIA.md`: apresentação biográfica.
 - `CATALOGO.md`: catálogo das publicações.
 - `PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md`: documento filosófico e estrutural.
