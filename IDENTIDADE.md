@@ -14,11 +14,10 @@ O [site oficial](https://nissieloeulirico.wordpress.com/) é o ponto central de 
 
 - **WordPress:** apresentação do autor e leitura pública das obras.
 - **GitHub:** arquivos-fonte, documentação e histórico de organização do acervo.
-- **Zenodo:** preservação de registros e versões arquivadas.
 - **ORCID:** identificação persistente do autor.
 - **Recanto das Letras:** circulação literária de publicações.
 
-O registro arquivado do acervo no Zenodo está identificado pelo DOI [10.5281/zenodo.24450481](https://doi.org/10.5281/zenodo.24450481). O DOI [10.5281/zenodo.24296793](https://doi.org/10.5281/zenodo.24296793) identifica a publicação de *Coração — Quatro movimentos, um só pulsar*.
+O DOI [10.5281/zenodo.24296793](https://doi.org/10.5281/zenodo.24296793) identifica especificamente a publicação de *Coração — Quatro movimentos, um só pulsar*.
 
 ## Documentos de referência
 
