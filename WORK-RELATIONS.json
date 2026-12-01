@@ -16,7 +16,8 @@
       "id": "collection-eu-poeta",
       "type": "CreativeWorkSeries",
       "name": "Eu, Poeta",
-      "status": "projeto de coleção"
+      "status": "coleção em andamento",
+      "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/README.md"
     },
     {
       "id": "coracao",
@@ -24,7 +25,8 @@
       "name": "Coração — Quatro movimentos, um só pulsar",
       "status": "publicado",
       "url": "https://nissieloeulirico.com.br/coracao-livro-nissiel-o-eulirico/",
-      "identifier": "https://doi.org/10.5281/zenodo.24296793"
+      "identifier": "https://doi.org/10.5281/zenodo.24296793",
+      "archivePage": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/coracao.md"
     },
     {
       "id": "encontro",
