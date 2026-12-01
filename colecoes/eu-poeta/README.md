@@ -16,6 +16,11 @@ O primeiro livro da coleção. Uma obra poética organizada em quatro movimentos
 
 **[Conheça a obra e acesse sua página individual](./coracao.md).**
 
+### Publicação de *Coração*
+
+- [Ler ou baixar gratuitamente o e-book em PDF](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao-nissiel-o-eulirico-ebook-gratuito.pdf)
+- [Adquirir a edição física impressa no Clube de Autores](https://clubedeautores.com.br/livro/coracao-2)
+
 ## O percurso da coleção
 
 - **Coração** — publicado. Aquilo que fica marcado.
