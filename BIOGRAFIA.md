@@ -1,16 +1,102 @@
-# Quem é Nissiel, O Eulírico?
+# Sobre o Autor
 
-**Escritor independente, filósofo, poeta e pensador brasileiro.**
+**Nissiel, O Eulírico** é o pseudônimo literário de **Tiago da Silva Santos**, escritor independente, filósofo, poeta e pensador brasileiro. Nascido em 16 de abril de 2000, em Sergipe, é o filho mais velho de uma família com três irmãos e duas irmãs.
 
-Nissiel, O Eulírico é o pseudônimo literário de **Tiago da Silva Santos**, escritor independente, filósofo, poeta e pensador brasileiro. Tiago nasceu em 16 de abril de 2000, em Sergipe, e é o filho mais velho de uma família com quatro irmãos e duas irmãs.
+## Minha história: origem e infância
 
-**Filiação**
-- Pai: José Oseas Dos Santos
-- Mãe: Edna Da Silva
+Minha história começou antes mesmo de eu aprender a falar. Tive certo atraso no desenvolvimento da fala e, por muito tempo, chegaram a pensar que eu seria mudo. Talvez porque sentisse demais, assim costumo interpretar. Felizmente, não foi o caso. É curioso pensar que, hoje, dedico boa parte da minha vida justamente às palavras.
+
+Há também uma peculiaridade um tanto engraçada da minha infância: quem gostava de peito era eu. Em praticamente todas as fotografias antigas, apareço chorando. Ouvi dizer que o único jeito de me calar era dando o peito. Sim, eu era um menino gordinho e chorão. Hoje em dia, sou praticamente o completo inverso.
+
+Minha mãe teve-me aos dezesseis anos. Quando ainda era muito jovem, fugiu de casa para ficar com meu pai. Posteriormente, eles se separaram, e minha infância acabou sendo dividida entre duas vivências bastante diferentes.
+
+Passei períodos com meu pai e outros com minha mãe. Curiosamente, quando penso na minha infância, lembro-me de ter sido criança com meu pai, mas não consigo recordar essa mesma sensação com minha mãe.
+
+Com meu pai, eu era inconsequente. Vivia brincando com meus primos, inventando coisas e subindo nas árvores. Caía bastante, naturalmente, porque a prudência não parecia ser uma das minhas virtudes naquela época. Com ele, tive liberdade para experimentar, brincar e descobrir o mundo à minha maneira.
+
+Acredito que meu pai tenha moldado muito do meu caráter. Dele, recebi aquilo que costumo associar à postura, à disciplina e à responsabilidade. Já o coração, como costumo dizer, recebi da minha mãe.
+
+Não digo isso para estabelecer uma distinção entre o que cada um me deu, como se uma influência fosse superior à outra. Foram experiências diferentes, ambas importantes para a formação de quem sou.
+
+Com minha mãe, a realidade era outra. Mas, desde o início, quero deixar algo claro: ela lutou bastante por mim. Poderia simplesmente ter me deixado com meu pai, seguido seu caminho e virado as costas, mas, em sua teimosia, ainda bem que não fez isso. Preferiu entrar nesse cabo de guerra por mim, insistindo em permanecer presente na minha vida. Sou feliz e grato por isso, porque me sinto extremamente querido, embora reconheça que a vida ao lado dela nem sempre tenha sido fácil.
+
+Ela também precisava trabalhar e, quando meu irmão nasceu, passei a assumir responsabilidades muito cedo. Se bem me recordo, tinha aproximadamente sete anos quando comecei a cuidar dele.
+
+De certa maneira, precisei ser, entre aspas, o pai do meu irmão.
+
+Lembro-me de assistir a *Baby Looney Tunes* e a outros desenhos na televisão. Gostava muito daqueles momentos, mas havia sempre uma responsabilidade acompanhando minha infância. Eu precisava cuidar dele, estar atento e assumir uma postura que nem sempre correspondia à idade que tinha.
+
+Não estou dizendo que isso foi bom ou ruim. Apenas reconheço que teve uma influência profunda sobre mim.
+
+## Aprender a guardar
+
+Existe aquele antigo ditado de que homem não chora. Durante muito tempo, essa ideia foi bastante presente na educação de muitos meninos. No meu caso, ela encontrou um terreno ainda mais particular: eu havia aprendido muito cedo que precisava ser responsável por outra pessoa.
+
+Minha mãe já tinha suas próprias dificuldades. Não queria preocupá-la, não queria acrescentar mais um peso àquilo que ela já carregava. Então, aprendi a guardar certas coisas.
+
+Não podia demonstrar medo, não podia me permitir certas fragilidades. Pelo menos, era assim que eu entendia meu papel.
+
+Lembro-me, por exemplo, de uma situação envolvendo meu irmão e o medo do escuro. Ele era bastante medroso, e eu costumava provocá-lo, tentando fazê-lo perder aquele medo. Certa vez, entrei no escuro e comecei a chamá-lo, dizendo que não havia motivo para ter medo. Tentava convencê-lo e até forçá-lo a entrar também, mesmo quando ele chorava.
+
+Na minha cabeça, estava ensinando meu irmão a ter coragem.
+
+Hoje, olhando para aquela lembrança, percebo algo diferente. Talvez eu também estivesse com medo. Talvez não quisesse ficar sozinho naquele escuro, talvez também quisesse que alguém... Sei lá. Eu também precisava de coragem, mas não conseguia reconhecer isso. Então, em vez de admitir meu próprio medo, tentava fazer com que ele não tivesse o dele.
+
+É curioso como, às vezes, ensinamos aos outros aquilo que nós mesmos ainda estamos tentando aprender.
+
+Acredito que essa experiência tenha moldado uma parte importante do meu caráter. Aprendi a assumir responsabilidades, a conter certas emoções e a não demonstrar aquilo que considerava uma fraqueza. E algumas dessas marcas continuam comigo.
+
+Até hoje, tenho dificuldade em chorar. Para mim, durante muito tempo, chorar significou demonstrar fraqueza. Não é algo de que simplesmente consiga me livrar, mesmo reconhecendo que sentir não deveria ser motivo de vergonha.
+
+Talvez seja por isso que minha escrita recorra tanto à imagem do sangue, do sangramento e da guerra.
+
+Existe uma razão pessoal por trás dessa linguagem. Sangrar, para mim, sempre foi uma maneira mais fácil de expressar aquilo que não conseguia chorar.
+
+> Sangrar é mais fácil do que chorar.
+
+A linguagem de guerra também faz parte da minha maneira de compreender a existência. É uma linguagem de luta, resistência e enfrentamento. Afinal, fui uma criança que precisou assumir responsabilidades antes de estar inteiramente preparada para elas.
+
+## Dos cacos aos mundos
+
+Mas existe outro aspecto dessa formação que considero ainda mais importante.
+
+Quando você aprende a guardar tudo o que sente, chega um momento em que esse reservatório começa a ficar cheio demais. E, quando um recipiente se aproxima do limite, é preciso encontrar alguma maneira de lidar com aquilo que está acumulado.
+
+Foi assim que comecei a desenvolver minhas próprias formas de organizar o que sentia e compreendia.
+
+Eu acumulava, observava, guardava. Quando percebia que estava próximo de transbordar, precisava parar e organizar tudo. Aprendi a criar linguagens, estruturas e maneiras de interpretar o mundo, não apenas para me compreender, mas também para compreender as pessoas e aprender a conviver com elas.
+
+Muitas coisas que hoje aparecem na minha escrita nasceram dessa necessidade.
+
+As estruturas que desenvolvo, as divisões que estabeleço e as reflexões que construo não surgiram de uma pretensão de genialidade. Surgiram, em grande parte, da necessidade de me entender, de encontrar alguma ordem dentro daquilo que, para mim, nem sempre foi fácil compreender.
+
+Precisei aprender a organizar para não transbordar.
+
+Eu precisava ser forte. Necessitava aprender a não quebrar, mas não conseguia. Então, encontrei outro caminho: juntar os cacos de um modo tão perfeito e organizado que ninguém pudesse perceber as rachaduras.
+
+Mas, para isso, precisava soldá-los, não simplesmente colá-los.
+
+Soldá-los com a imparcialidade, com a frieza, para que ninguém percebesse que eu havia quebrado. Enquanto guardava, organizava. E, enquanto organizava, desenhava os cacos no papel, tentando compreender como, quando e por que haviam se partido.
+
+Mas isso também não servia. Outros poderiam ver e ler aqueles desenhos. Poderiam reconhecer neles aquilo que eu tentava esconder.
+
+Então, desenvolvi mundos, linguagens e estruturas. Não apenas para compreender o caos que existia dentro de mim, mas também para escondê-lo. Para que as dores não ficassem tão expostas, para que as rachaduras não fossem tão facilmente reconhecidas.
+
+E talvez seja por isso que minha escrita seja tão sensível, mesmo quando sua linguagem parece fria, dura ou distante. Existe muito sentimento por trás dessa contenção. Existe um reservatório que passou anos sendo preenchido.
+
+Se hoje escolho expor parte dessas experiências, é porque sinto que chegou o momento de esvaziá-lo.
+
+Durante muito tempo, guardei aquilo que não sabia expressar. Agora, quero derramar um pouco do que acumulei. Não sei exatamente o que encontrarei depois disso, nem se conseguirei olhar para o mundo de uma maneira diferente.
+
+Talvez escrever seja justamente uma das formas que encontrei para começar.
+
+Não escrevo porque compreendi tudo. Escrevo também porque ainda estou tentando compreender.
+
+E, se por tantos anos aprendi a sangrar para não chorar, talvez tenha chegado o momento de permitir que as palavras levem aquilo que já não preciso carregar sozinho.
 
 ## O significado de Nissiel
 
-O nome Nissiel carrega para o autor o significado de sinal ou bandeira de Deus. Ele não compreende a bandeira como aquela que empunha a espada ou vence a batalha, mas como aquela que, ao fim do combate, é fincada em território inimigo, entre as marcas da luta e o sangue dos que avançaram. Ela não é o soldado, tampouco a vitória em si; é o sinal de que a vitória foi alcançada.
+O nome Nissiel carrega para mim o significado de sinal ou bandeira de Deus. Não compreendo a bandeira como aquela que empunha a espada ou vence a batalha, mas como aquela que, ao fim do combate, é fincada em território inimigo, entre as marcas da luta e o sangue dos que avançaram. Ela não é o soldado, tampouco a vitória em si; é o sinal de que a vitória foi alcançada.
 
 A bandeira pertence a um lado, carrega suas cores e representa sua origem, mas não permanece necessariamente em território aliado. Ela se ergue diante do inimigo, anunciando que houve resistência, enfrentamento e conquista. Não luta, não derruba muralhas, não empunha armas. Sua força está em permanecer onde antes parecia impossível chegar. É símbolo de presença, perseverança e triunfo: enquanto a espada abre caminho, a bandeira permanece para testemunhar que alguém chegou até ali.
 
@@ -18,41 +104,43 @@ A bandeira pertence a um lado, carrega suas cores e representa sua origem, mas n
 
 Eulírico representa uma concepção particular da expressão poética e da identidade autoral.
 
-Na compreensão de Nissiel, existem três personas que se relacionam na criação: o Eu-Onírico, aquele que sonha; o Eu-Lírico, a voz que se propaga; e o Poeta, aquele que vive. O poeta experimenta a existência, o Eu-Onírico transforma suas experiências em sonhos e possibilidades, e o Eu-Lírico dá voz àquilo que pode ultrapassar o próprio autor.
+Na minha compreensão, existem três personas que se relacionam na criação: o Eu-Onírico, aquele que sonha; o Eu-Lírico, a voz que se propaga; e o Poeta, aquele que vive. O poeta experimenta a existência, o Eu-Onírico transforma suas experiências em sonhos e possibilidades, e o Eu-Lírico dá voz àquilo que pode ultrapassar o próprio autor.
 
-É justamente nessa última ideia que se encontra o sentido do pseudônimo. A voz nasce no autor, mas não precisa permanecer nele. Como um eco, pode alcançar outras pessoas, encontrar identificação em outras experiências e permitir que cada leitor se reconheça, de alguma maneira, através do pulsar de quem escreve.
+É justamente nessa última ideia que encontro o sentido do meu pseudônimo. A voz nasce em mim, mas não precisa permanecer em mim. Como um eco, pode alcançar outras pessoas, encontrar identificação em outras experiências e permitir que cada leitor se reconheça, de alguma maneira, através do meu pulsar.
 
 ## A escrita e seus caminhos
 
-A produção literária de Nissiel O Eulírico transita entre poesia, narrativas, salmos, reflexões filosóficas e criação de universos imaginários. Explora temas como amor, memória, fé, existência, consciência, natureza humana e as contradições que atravessam a vida.
+Minha produção literária transita entre poesia, narrativas, salmos, reflexões filosóficas e criação de universos imaginários. Exploro temas como amor, memória, fé, existência, consciência, natureza humana e as contradições que atravessam a vida.
 
-Sua caminhada com a escrita começou ainda na adolescência. Entretanto, ao perceber que sua escrita era bruta, densa e pesada, decidiu afastar-se dela por um tempo. Dedicou-se ao estudo da narrativa e, sobretudo, à leitura. Somente dez anos depois retornou à escrita, trazendo consigo um olhar mais amadurecido sobre a palavra e suas possibilidades.
+Minha caminhada com a escrita começou ainda na adolescência. Entretanto, ao perceber que minha escrita era bruta, densa e pesada, decidi afastar-me dela por um tempo. Dediquei-me ao estudo da narrativa e, sobretudo, à leitura. Somente dez anos depois retornei à escrita, trazendo comigo um olhar mais amadurecido sobre a palavra e suas possibilidades.
 
-Esse percurso culminou em seu primeiro livro, **Coração — Quatro movimentos, um só pulsar**, publicado em edição impressa e digital. Um primeiro passo que levou dez longos anos para acontecer.
+Esse percurso culminou em meu primeiro livro, **Coração — Quatro movimentos, um só pulsar**, publicado em edição impressa e digital. Um primeiro passo que levou dez longos anos para acontecer.
 
-Nissiel mantém seu WordPress como vitrine literária e acervo público, disponibilizando gratuitamente suas obras para leitura e consulta. Utiliza também o GitHub como repositório, preservando e organizando seus trabalhos e suas publicações.
+Mantenho meu WordPress como vitrine literária e acervo público, disponibilizando gratuitamente minhas obras para leitura e consulta. Utilizo também o GitHub como repositório, preservando e organizando meus trabalhos e suas publicações.
 
-Sua escrita não pretende oferecer respostas definitivas. Procura provocar pensamentos, despertar sentimentos e construir pontes entre experiências individuais e universais.
+Minha escrita não pretende oferecer respostas definitivas. Procura provocar pensamentos, despertar sentimentos e construir pontes entre experiências individuais e universais.
 
-Afinal, a voz pode ser sua, mas o eco pertence também àqueles que nela encontram algo de si.
+Afinal, a voz pode ser minha, mas o eco pertence também àqueles que nela encontram algo de si.
 
 ## Pensamento e organização da obra
 
-A apresentação ampliada do pensamento filosófico de Nissiel, de sua arquitetura da realidade e dos mecanismos próprios de organização literária está disponível no documento complementar:
+A apresentação ampliada do meu pensamento filosófico, da arquitetura da realidade e dos mecanismos próprios de organização literária está disponível no documento complementar:
 
 - [O pensamento e a organização da obra](PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md)
-- [Página correspondente no site oficial](https://nissieloeulirico.wordpress.com/pensamento-e-organizacao-da-obra/)
+- [Página correspondente no site oficial](https://nissieloeulirico.com.br/pensamento-e-organizacao-da-obra/)
 
-## Acesso ao acervo
+## Identificação autoral
 
-Para consultar as obras, os canais oficiais e os registros bibliográficos, acesse o [site oficial de Nissiel, O Eulírico](https://nissieloeulirico.wordpress.com/), que reúne essas referências em um único ponto de entrada.
+- **Nome autoral:** Nissiel, O Eulírico
+- **Nome civil:** Tiago da Silva Santos
+- **Nascimento:** 16 de abril de 2000
+- **Naturalidade:** Sergipe, Brasil
+- **Filiação:** José Oseas dos Santos e Edna da Silva
+- **Atuação:** escritor independente, filósofo, poeta e pensador brasileiro
+- **Idioma principal:** português brasileiro (pt-BR)
+- **ORCID:** [0009-0008-3172-7743](https://orcid.org/0009-0008-3172-7743)
 
-**Identificação autoral:** Nissiel, O Eulírico  
-**Nome civil:** Tiago da Silva Santos  
-**Nascimento:** 16 de abril de 2000  
-**Naturalidade:** Sergipe, Brasil  
-**Atuação:** escritor independente, filósofo, poeta e pensador brasileiro  
-**Idioma principal:** português brasileiro (pt-BR)
+Para consultar as obras, os canais oficiais e os registros bibliográficos, acesse o [site oficial de Nissiel, O Eulírico](https://nissieloeulirico.com.br/), que reúne essas referências em um único ponto de entrada.
 
 ---
 
