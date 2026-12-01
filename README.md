@@ -10,9 +10,6 @@ Este é o repositório oficial do acervo de **Nissiel, O Eulírico**, pseudônim
 
 - **Site oficial — vitrine principal:** https://nissieloeulirico.com.br/
 - **WordPress — plataforma de publicação e arquivo:** https://nissieloeulirico.wordpress.com/
-- **Coração — edição impressa no Clube de Autores:** https://clubedeautores.com.br/livro/coracao-2
-- **Coração — e-book gratuito:** https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao-nissiel-o-eulirico-ebook-gratuito.pdf
-- **Coração — publicação no Recanto das Letras:** https://www.recantodasletras.com.br/e-livros-de-poesias/8765826
 
 ### Redes e presença pública
 
@@ -22,7 +19,6 @@ Este é o repositório oficial do acervo de **Nissiel, O Eulírico**, pseudônim
 ### Identificação e preservação bibliográfica
 
 - **ORCID — identificação de pesquisador/autor:** https://orcid.org/0009-0008-3172-7743
-- **Zenodo — registro do acervo:** https://doi.org/10.5281/zenodo.24450481
 - **Zenodo — registro de Coração:** https://doi.org/10.5281/zenodo.24296793
 
 ### Repositórios técnicos
@@ -31,13 +27,13 @@ Este é o repositório oficial do acervo de **Nissiel, O Eulírico**, pseudônim
 - **Perfil GitHub:** https://github.com/nissieloeulirico
 - **Esta Caixa de Pandora — repositório-matriz do acervo:** https://github.com/nissieloeulirico/Caixa-De-Pandora
 
-A Caixa de Pandora funciona como arquivo-matriz e ponto de organização das obras e de seus registros. O repositório técnico do site preserva a estrutura de publicação e os arquivos de implementação. O site oficial é a vitrine pública; o WordPress permanece como plataforma de publicação e arquivo de textos. O Zenodo registra versões arquivadas e seus DOI identificam registros específicos, sem substituir os repositórios em atualização contínua.
+A Caixa de Pandora funciona como arquivo-matriz e ponto de organização das obras e de seus registros. O repositório técnico do site preserva a estrutura de publicação e os arquivos de implementação. O site oficial é a vitrine pública; o WordPress permanece como plataforma de publicação e arquivo de textos. Os registros bibliográficos específicos permanecem vinculados às respectivas obras.
 
 Os links acima são os endereços públicos confirmados até esta atualização.
 
 ## Coleções
 
-- **[Eu, Poeta](colecoes/eu-poeta/README.md):** apresentação da coleção e acesso às páginas individuais de suas obras.
+- **[Eu, Poeta](colecoes/eu-poeta/README.md):** apresentação da coleção e acesso às páginas individuais de suas obras. O PDF gratuito e as informações da edição impressa de *Coração* ficam reunidos na página da própria coleção.
   - [Coração — Quatro movimentos, um só pulsar](colecoes/eu-poeta/coracao.md): primeira obra publicada da coleção.
 
 ## Comece pelo assunto
@@ -61,14 +57,6 @@ Os links acima são os endereços públicos confirmados até esta atualização.
 - `CATALOGO.md`: catálogo das publicações.
 - `PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md`: documento filosófico e estrutural.
 - `IDENTIDADE.md`: referência de identidade autoral.
-
-## Publicação de referência
-
-**Coração — Quatro movimentos, um só pulsar**, primeiro livro do autor.
-
-- [Página de apresentação no site oficial](https://nissieloeulirico.github.io/coracao-livro-nissiel-o-eulirico/)
-- [E-book integral gratuito em PDF](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao-nissiel-o-eulirico-ebook-gratuito.pdf)
-- **ISBN do e-book:** 978-65-02-53759-6 (identifica a edição digital; não se aplica à edição impressa).\n- [DOI da publicação](https://doi.org/10.5281/zenodo.24296793)
 
 ## Autoria e licença
 
