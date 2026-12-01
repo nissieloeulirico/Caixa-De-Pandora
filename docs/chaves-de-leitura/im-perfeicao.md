@@ -7,6 +7,7 @@
 **Gênero:** poema lírico-confessional e filosófico, com crítica religiosa, reflexão ética e erotismo.  
 **Chave:** NISSIEL:OBRA:IM-PERFEICAO  
 **Texto original:** [Im-Perfeição](https://nissieloeulirico.wordpress.com/2026/10/31/im-perfeicao/)
+**Entrelinhas:** [Memória de composição — Im-Perfeição](https://nissieloeulirico.com.br/2026/11/30/entrelinhas-im-perfeicao/)
 
 ## Reconto interpretativo
 
