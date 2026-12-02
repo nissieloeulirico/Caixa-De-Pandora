@@ -203,3 +203,15 @@
 ¹⁰¹ Quando o amor, em fim...(Sei lá)
 
 ¹⁰² Sangro letras, porque amei antes de digno do amor me tornar.
+
+¹⁰³ Eis-me mais uma vez aqui, folha em branco diante do olhar.
+
+¹⁰⁴ Sangro letras, pois as águas já não sabem fluir. Rios de sangue escorrem dos olhos, contornam o corpo, alcançam os braços e descem sobre as mãos. Tingindo de escarlate a pluma, dão forma àquilo que há no coração.
+
+¹⁰⁵ Sangro letras.
+
+¹⁰⁶ Pois as águas sufocam, afogam e levam consigo o que resta de mim. Mas o escarlate do sangrar alivia a dor da alma e acalma o espírito, pois, ao dar forma às letras, expurgo a solidão.
+
+¹⁰⁷ Sangro letras.
+
+¹⁰⁸ Sangro... até que o pulsar... venha a terminar.
