@@ -214,4 +214,4 @@
 
 ¹⁰⁷ Sangro letras.
 
-¹⁰⁸ Sangro... até que o pulsar... venha a terminar.
+¹⁰⁸ — Sangro... até que o pulsar... venha a terminar... e se silenciar meu coraç...
