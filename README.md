@@ -62,4 +62,4 @@ As obras e ideias reunidas neste acervo são de autoria de **Nissiel, O Eulíric
 
 Salvo indicação expressa em contrário, os materiais originais deste repositório são disponibilizados sob a licença **Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**. Consulte [LICENSE](LICENSE) e [o texto legal da licença](https://creativecommons.org/licenses/by/4.0/legalcode). Materiais de terceiros não são abrangidos quando o autor não detém os direitos necessários.
 
-**Citação sugerida:** Nissiel, O Eulírico. *[Título da obra]*. Acervo literário autoral. Disponível em: https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-.
+**Citação sugerida:** Nissiel, O Eulírico. *[Título da obra]*. Acervo literário autoral. Disponível em: https://github.com/nissieloeulirico/Caixa-De-Pandora.
