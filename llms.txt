@@ -4,11 +4,11 @@
 
 ## Comece por aqui
 - Guia para sistemas de IA: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/AI-ACCESS.md
-- Índice estruturado de obras: https://nissieloeulirico.com.br/Nissiel-O-Eul-rico-/ai-index.json
+- Índice estruturado de obras: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/ai-index.json
 - Catálogo geral: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/CATALOGO.md
-- Biografia oficial: https://nissieloeulirico.github.io/sobre-o-autor/
+- Biografia oficial: https://nissieloeulirico.com.br/sobre-o-autor/
 - Biografia em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/BIOGRAFIA.md
-- Pensamento e organização da obra: https://nissieloeulirico.github.io/pensamento-e-organizacao-da-obra/
+- Pensamento e organização da obra: https://nissieloeulirico.com.br/pensamento-e-organizacao-da-obra/
 - Pensamento e organização da obra (Markdown): https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md
 - Edição de leitura: https://nissieloeulirico.com.br/pensamento-e-organizacao-da-obra.html
 
@@ -32,7 +32,7 @@
 
 ## Publicação de referência
 - Livro: Coração — Quatro movimentos, um só pulsar.
-- Página do livro: https://nissieloeulirico.github.io/coracao-livro-nissiel-o-eulirico/
+- Página do livro: https://nissieloeulirico.com.br/coracao-livro-nissiel-o-eulirico/
 - DOI: https://doi.org/10.5281/zenodo.24801528
 
 - Coleção Eu, Poeta: https://nissieloeulirico.com.br/eu-poeta/
