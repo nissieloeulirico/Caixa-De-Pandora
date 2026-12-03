@@ -8,8 +8,8 @@
 **Obra:** primeira parte da coletânea *Eu, Poeta*.  
 **Chave:** NISSIEL:OBRA:CORACAO  
 **Texto original:** [Coração — página oficial e e-book](https://nissieloeulirico.wordpress.com/coracao-livro-nissiel-o-eulirico/)  
-**E-book gratuito:** [PDF integral da edição definitiva](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao-nissiel-o-eulirico-ebook-gratuito.pdf)  
-**Identificador persistente:** [DOI 10.5281/zenodo.24296793](https://doi.org/10.5281/zenodo.24296793)
+**E-book gratuito:** [PDF integral da edição definitiva](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf)  
+**Identificador persistente:** [DOI 10.5281/zenodo.24801528](https://doi.org/10.5281/zenodo.24801528)
 
 ## Reconto interpretativo da obra como conjunto
 
