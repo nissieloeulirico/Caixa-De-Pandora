@@ -8,7 +8,7 @@
 
 ## Referência principal
 
-O [site oficial](https://nissieloeulirico.wordpress.com/) é o ponto central de apresentação e acesso público ao acervo. A [página Sobre o Autor](https://nissieloeulirico.wordpress.com/sobre-o-autor/) contém a biografia; o [Acervo Geral](https://nissieloeulirico.wordpress.com/acervo/) reúne as publicações.
+O [site oficial](https://nissieloeulirico.com.br/) é o ponto central de apresentação e acesso público ao acervo. O [WordPress](https://nissieloeulirico.wordpress.com/) funciona como vitrine complementar e arquivo público; a [página Sobre o Autor](https://nissieloeulirico.com.br/sobre-o-autor/) contém a biografia.
 
 ## Função dos espaços digitais
 
@@ -17,7 +17,7 @@ O [site oficial](https://nissieloeulirico.wordpress.com/) é o ponto central de 
 - **ORCID:** identificação persistente do autor.
 - **Recanto das Letras:** circulação literária de publicações.
 
-O DOI [10.5281/zenodo.24296793](https://doi.org/10.5281/zenodo.24296793) identifica especificamente a publicação de *Coração — Quatro movimentos, um só pulsar*.
+O DOI [10.5281/zenodo.24801528](https://doi.org/10.5281/zenodo.24801528) identifica a edição digital de *Coração — Quatro movimentos, um só pulsar*. O DOI [10.5281/zenodo.24763782](https://doi.org/10.5281/zenodo.24763782) identifica a edição digital de *Pulsar*.
 
 ## Documentos de referência
 
@@ -35,4 +35,4 @@ Os arquivos Markdown são as fontes textuais de referência das obras correspond
 
 ## Como citar
 
-**Nissiel, O Eulírico.** *[Título da obra]*. Acervo literário autoral. Disponível em: https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-. Acesso em: [data de acesso].
+**Nissiel, O Eulírico.** *[Título da obra]*. Acervo literário autoral. Disponível em: https://github.com/nissieloeulirico/Caixa-De-Pandora. Acesso em: [data de acesso].
