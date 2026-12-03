@@ -531,9 +531,12 @@
       "encodingFormat": "text/html",
       "sameAs": [
         "https://nissieloeulirico.com.br/coracao-livro-nissiel-o-eulirico/",
-        "https://nissieloeulirico.wordpress.com/coracao-livro-nissiel-o-eulirico/"
+        "https://nissieloeulirico.wordpress.com/coracao-livro-nissiel-o-eulirico/",
+        "https://doi.org/10.5281/zenodo.24801528",
+        "https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf",
+        "https://nissieloeulirico.com.br/eu-poeta/"
       ],
-      "identifier": "https://doi.org/10.5281/zenodo.24296793",
+      "identifier": "https://doi.org/10.5281/zenodo.24801528",
       "bookFormat": "https://schema.org/EBook",
       "workId": "NISSIEL:OBRA:CORACAO",
       "interpretiveKey": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/chaves-de-leitura/coracao.md",
@@ -542,7 +545,8 @@
         "@type": "CreativeWorkSeries",
         "name": "Eu, Poeta",
         "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/README.md"
-      }
+      },
+      "downloadUrl": "https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf"
     },
     {
       "@type": "CreativeWork",
@@ -750,6 +754,35 @@
         "url": "https://nissieloeulirico.com.br/entrelinhas/"
       },
       "workId": "NISSIEL:MEMORIA:ANJO-REBELDE-DA-ME-O-TEU"
+    },
+    {
+      "@type": "Book",
+      "name": "Pulsar — Quatro vias, um só ritmo",
+      "genre": "livro",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-3172-7743"
+        ]
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://nissieloeulirico.com.br/eu-poeta/",
+      "encodingFormat": "application/pdf",
+      "downloadUrl": "https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf",
+      "identifier": "https://doi.org/10.5281/zenodo.24763782",
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24763782",
+        "https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf",
+        "https://nissieloeulirico.com.br/eu-poeta/"
+      ],
+      "workId": "NISSIEL:OBRA:PULSAR",
+      "isPartOf": {
+        "@type": "CreativeWorkSeries",
+        "name": "Eu, Poeta",
+        "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/README.md"
+      }
     }
   ],
   "about": {
