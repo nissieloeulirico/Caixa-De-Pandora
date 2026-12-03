@@ -10,11 +10,11 @@
 - Outros: espaço reservado, ainda não publicado na navegação.
 
 ## Comece por aqui
-- Guia para sistemas de IA: https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-/blob/main/AI-ACCESS.md
+- Guia para sistemas de IA: https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/AI-ACCESS.md
 - Índice estruturado de obras: https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/ai-index.json
-- Catálogo geral: https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/CATALOGO.md
+- Catálogo geral: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/CATALOGO.md
 - Biografia oficial: https://nissieloeulirico.wordpress.com/sobre-o-autor/
-- Biografia em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/BIOGRAFIA.md
+- Biografia em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/BIOGRAFIA.md
 
 ## Fontes oficiais
 - Site: https://nissieloeulirico.wordpress.com/
@@ -27,13 +27,17 @@
 - Entrelinhas: https://nissieloeulirico.wordpress.com/entrelinhas/
 - Nova memória de composição — Im-Perfeição: https://nissieloeulirico.com.br/2026/11/30/entrelinhas-im-perfeicao/
 - Nova memória conjunta — Era Uma Vez & O Pai de Família: https://nissieloeulirico.com.br/2026/11/30/entrelinhas-era-uma-vez-o-pai-de-familia/
-- Repositório: https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-
+- Repositório: https://github.com/nissieloeulirico/Caixa-De-Pandora
 
 ## Publicação de referência
 - Livro: Coração — Quatro movimentos, um só pulsar.
 - Página do livro: https://nissieloeulirico.wordpress.com/coracao-livro-nissiel-o-eulirico/
-- PDF integral: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao_nissiel_o_eulirico_edicao_definitiva.pdf
-- DOI: https://doi.org/10.5281/zenodo.24296793
+- PDF integral: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf
+- DOI: https://doi.org/10.5281/zenodo.24801528
+
+- Coleção Eu, Poeta: https://nissieloeulirico.com.br/eu-poeta/
+- Pulsar — PDF gratuito: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf
+- DOI de Pulsar: https://doi.org/10.5281/zenodo.24763782
 
 ## Acesso por máquina
 Prefira o arquivo Markdown bruto quando listado no índice JSON. Use as páginas HTML para leitura e metadados Schema.org. Para obras sem fonte no GitHub, use a URL WordPress individual indicada no catálogo.
