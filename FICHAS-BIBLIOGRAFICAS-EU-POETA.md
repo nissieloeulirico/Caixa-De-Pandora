@@ -22,7 +22,7 @@ Este documento organiza a identificação bibliográfica das três partes previs
 **Situação editorial:** obra concluída e publicada em edição impressa e digital  
 **Página da obra:** https://nissieloeulirico.wordpress.com/coracao-livro-nissiel-o-eulirico/  
 **E-book gratuito:** https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf  
-**Página comercial:** https://www.perse.com.br/Coracao-20604.htm  
+**Página comercial:** https://perse.com.br/Coracao-20604.htm  
 **DOI do registro digital:** https://doi.org/10.5281/zenodo.24801528  
 **ISBN do e-book:** 978-65-02-53759-6. Identifica a edição digital; não deve ser reutilizado na edição impressa.  
 **Data de publicação:** 2026 (dia e mês a confirmar conforme a edição bibliográfica definitiva).  
