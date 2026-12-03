@@ -32,7 +32,7 @@ Os links acima são os endereços públicos confirmados até esta atualização.
 
 ## Coleções
 
-- **[Eu, Poeta](colecoes/eu-poeta/README.md):** apresentação da coleção e acesso às páginas individuais de suas obras. O PDF gratuito e as informações da edição impressa de *Coração* ficam reunidos na página da própria coleção.
+- **[Eu, Poeta](colecoes/eu-poeta/README.md):** coleção formada por *Coração*, *Pulsar* e *Ritmo*. Os dois primeiros livros estão publicados e têm e-books gratuitos e registros DOI: [Coração — PDF](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf) · [Coração — DOI](https://doi.org/10.5281/zenodo.24801528) · [Pulsar — PDF](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf) · [Pulsar — DOI](https://doi.org/10.5281/zenodo.24763782).
 
 ## Comece pelo assunto
 
@@ -50,7 +50,8 @@ Os links acima são os endereços públicos confirmados até esta atualização.
 - `poemas/`: fontes dos poemas em Markdown.
 - `narrativas/`: fontes de contos e narrativas.
 - `entrelinhas/`: memórias de composição, mantidas separadas das obras.
-- `colecoes/`: páginas de apresentação das coleções e registros individuais de suas obras.\n- `docs/`: edições HTML de leitura, índices e arquivos de apoio.
+- `colecoes/`: páginas de apresentação das coleções e registros individuais de suas obras.
+- `docs/`: edições HTML de leitura, índices e arquivos de apoio.
 - `BIOGRAFIA.md`: apresentação biográfica.
 - `CATALOGO.md`: catálogo das publicações.
 - `PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md`: documento filosófico e estrutural.
