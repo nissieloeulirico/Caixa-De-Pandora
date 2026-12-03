@@ -203,11 +203,11 @@ Coleção formada por três obras autônomas e relacionadas: **Coração**, **Pu
 ## 9. Obras publicadas em outras plataformas
 
 **Coração — Quatro movimentos, um só pulsar**  
-Livro de poesia de **Nissiel, O Eulírico**, publicado em edição impressa e e-book pela [PerSe — página oficial e compra](https://perse.com.br/Coracao-20604.htm). A edição definitiva integral também está disponível gratuitamente em [PDF para leitura e download](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf).  
+Livro de poesia de **Nissiel, O Eulírico**, publicado em edição digital gratuita e edição impressa pelo [Clube de Autores](https://clubedeautores.com.br/livro/coracao-2). A edição definitiva integral também está disponível gratuitamente em [PDF para leitura e download](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf).  
 Página de apresentação no site do autor: [Coração — Livro de Nissiel, O Eulírico](https://nissieloeulirico.wordpress.com/coracao-livro-nissiel-o-eulirico/).  
-Outras referências: [Recanto das Letras](https://www.recantodasletras.com.br/e-livros-de-poesias/8765826) · [DOI 10.5281/zenodo.24801528](https://doi.org/10.5281/zenodo.24801528) · [Registro no Zenodo](https://zenodo.org/records/24801528).  
+Registro digital: [DOI 10.5281/zenodo.24801528](https://doi.org/10.5281/zenodo.24801528) · [Registro no Zenodo](https://zenodo.org/records/24801528).  
 Outras referências: [Pulsar — PDF gratuito](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf) · [DOI de Pulsar](https://doi.org/10.5281/zenodo.24763782).  
-ISBN do e-book: **978-65-02-53759-6** (identificador da edição digital; a edição impressa deve ter ISBN próprio). Dados da edição PerSe: 109 páginas. Estado: publicado e disponível em formatos impresso e digital.
+ISBN do e-book: **978-65-02-53759-6** (identificador da edição digital; a edição impressa deve ter ISBN próprio). Estado: publicado em edição digital e impressa.
 
 ---
 
