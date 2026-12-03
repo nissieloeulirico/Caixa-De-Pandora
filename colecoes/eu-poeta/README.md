@@ -18,16 +18,28 @@ O primeiro livro da coleção. Uma obra poética organizada em quatro movimentos
 
 ### Publicação de *Coração*
 
-- [Ler ou baixar gratuitamente o e-book em PDF](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao-nissiel-o-eulirico-ebook-gratuito.pdf)
-- [Adquirir a edição física impressa no Clube de Autores](https://clubedeautores.com.br/livro/coracao-2)
+- [Ler ou baixar gratuitamente o e-book em PDF]( https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf )
+- [Registro DOI de Coração no Zenodo](https://doi.org/10.5281/zenodo.24801528)
+- [Edição na PerSe](https://www.perse.com.br/Coracao-20604.htm)
+- [Edição impressa no Clube de Autores](https://clubedeautores.com.br/livro/coracao-2)
+
+## Segunda obra publicada
+
+### Pulsar — Quatro vias, um só ritmo
+
+O segundo livro da coleção já está publicado e disponível gratuitamente em edição digital.
+
+- [Ler ou baixar gratuitamente o e-book em PDF](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf)
+- [Registro DOI de Pulsar no Zenodo](https://doi.org/10.5281/zenodo.24763782)
+- [Página da coleção Eu, Poeta](https://nissieloeulirico.com.br/eu-poeta/)
 
 ## O percurso da coleção
 
 - **Coração** — publicado. Aquilo que fica marcado.
-- **Pulsar** — planejado. Aquilo que mantém vivo.
+- **Pulsar** — publicado. Aquilo que mantém vivo.
 - **Ritmo** — planejado. Aquilo que conduz a vida.
 
-As próximas obras serão incorporadas à coleção quando seus respectivos projetos editoriais estiverem concluídos.
+Ritmo será incorporado à coleção quando seu projeto editorial estiver concluído.
 
 ---
 
