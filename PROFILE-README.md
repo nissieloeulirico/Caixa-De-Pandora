@@ -14,19 +14,22 @@ Minha trajetória com a escrita começou na adolescência. Após um período ded
 
 ## Obras e acervo
 
-- [Biblioteca digital](https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/)
-- [Catálogo completo de obras](https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/CATALOGO.md)
-- [Índice estruturado para sistemas de IA](https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/ai-index.json)
-- [Guia de acesso para sistemas de IA](https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/AI-ACCESS.md)
-- [Arquivos Markdown das obras](https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-/tree/main/poemas)
-- [Coração — página do livro](https://www.perse.com.br/detalhes_produto-autor.php?cod_produto=20604)
-- [Coração — DOI](https://doi.org/10.5281/zenodo.24296793)
+- [Biblioteca digital](https://nissieloeulirico.com.br/)
+- [Catálogo completo de obras](https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/CATALOGO.md)
+- [Índice estruturado para sistemas de IA](https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/ai-index.json)
+- [Guia de acesso para sistemas de IA](https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/AI-ACCESS.md)
+- [Arquivos Markdown das obras](https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/poemas)
+- [Coração — página do livro](https://www.perse.com.br/Coracao-20604.htm)
+- [Coração — PDF gratuito](https://nissieloeulirico.com.br/wp-content/uploads/2026/12/coracao.pdf)
+- [Coração — DOI](https://doi.org/10.5281/zenodo.24801528)
+- [Pulsar — PDF gratuito](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf)
+- [Pulsar — DOI](https://doi.org/10.5281/zenodo.24763782)
 
 ## Canais oficiais
 
 - [Site e acervo público](https://nissieloeulirico.wordpress.com/)
 - [Biografia completa](https://nissieloeulirico.wordpress.com/sobre-o-autor/)
-- [GitHub — repositório literário](https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-)
+- [GitHub — repositório literário](https://github.com/nissieloeulirico/Caixa-De-Pandora)
 
 ## Autoria
 
