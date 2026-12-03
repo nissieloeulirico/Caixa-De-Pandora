@@ -28,7 +28,7 @@ Comece pelo [Portal Sofia](https://nissieloeulirico.com.br/sofia/), guia técnic
 - Biografia em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/BIOGRAFIA.md
 - Apresentação do pensamento e da organização da obra: https://nissieloeulirico.com.br/pensamento-e-organizacao-da-obra/
 - Fonte Markdown da apresentação: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md
-- Edição HTML de leitura: https://nissieloeulirico.com.br/pensamento-e-organizacao-da-obra.html
+- Edição HTML de leitura: https://nissieloeulirico.com.br/pensamento-e-organizacao-da-obra/
 
 - Coração — PDF gratuito: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf · DOI: https://doi.org/10.5281/zenodo.24801528
 - Pulsar — PDF gratuito: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf · DOI: https://doi.org/10.5281/zenodo.24763782
@@ -36,14 +36,14 @@ Comece pelo [Portal Sofia](https://nissieloeulirico.com.br/sofia/), guia técnic
 ## Endereços de referência
 
 - Perfil público GitHub: https://github.com/nissieloeulirico
-- Repositório oficial do acervo: https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-
+- Repositório oficial do acervo: https://github.com/nissieloeulirico/Caixa-De-Pandora
 - Leitura direta do catálogo em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/CATALOGO.md
 - Leitura direta da biografia em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/BIOGRAFIA.md
 
 - Índice estruturado: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/ai-index.json
 - Biblioteca digital: https://nissieloeulirico.com.br/
 - Catálogo: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/CATALOGO.md
-- Repositório: https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-
+- Repositório: https://github.com/nissieloeulirico/Caixa-De-Pandora
 - Site oficial e domínio canônico: https://nissieloeulirico.com.br/
 - Plataforma complementar / arquivo histórico WordPress: https://nissieloeulirico.wordpress.com/
 - Página de acervo: https://nissieloeulirico.com.br/acervo/
