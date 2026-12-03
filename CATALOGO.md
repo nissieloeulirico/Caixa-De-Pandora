@@ -9,8 +9,8 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
 **Plataforma complementar / arquivo histórico:** https://nissieloeulirico.wordpress.com/  
 **Sobre o autor:** https://nissieloeulirico.com.br/sobre-o-autor/  
 **Acervo geral:** https://nissieloeulirico.com.br/acervo/  
-**Repositório:** https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-  
-**Biblioteca digital:** https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/ (a publicação depende da ativação em Settings → Pages).  
+**Repositório técnico e acervo documental:** https://github.com/nissieloeulirico/Caixa-De-Pandora  
+**Site oficial:** https://nissieloeulirico.com.br/  
 **Guia de acesso para IA:** [AI-ACCESS.md](AI-ACCESS.md) · **Perfil autoral:** [AUTHOR-PROFILE.json](AUTHOR-PROFILE.json) · **Mapa de relações:** [WORK-RELATIONS.json](WORK-RELATIONS.json) · **Índice estruturado:** [docs/ai-index.json](docs/ai-index.json) · **llms.txt:** [llms.txt](llms.txt).
 
 > **Estado documental:** o catálogo reúne as publicações listadas no site. Os arquivos-fonte Markdown e as edições HTML correspondentes estão organizados neste repositório; as demais publicações permanecem ligadas às suas páginas oficiais no WordPress.
@@ -21,7 +21,7 @@ Este catálogo identifica as publicações atualmente disponíveis no site ofici
 
 ### [Eu, Poeta](colecoes/eu-poeta/README.md)
 
-Coleção formada por três obras autônomas e relacionadas: **Coração**, **Pulsar** e **Ritmo**. A primeira obra publicada é [Coração — Quatro movimentos, um só pulsar](colecoes/eu-poeta/coracao.md). Pulsar e Ritmo permanecem planejadas.
+Coleção formada por três obras autônomas e relacionadas: **Coração**, **Pulsar** e **Ritmo**. [Coração](colecoes/eu-poeta/coracao.md) e [Pulsar](colecoes/eu-poeta/README.md) estão publicados; [Ritmo](colecoes/eu-poeta/README.md) permanece planejado.
 
 ---
 
@@ -203,9 +203,10 @@ Coleção formada por três obras autônomas e relacionadas: **Coração**, **Pu
 ## 9. Obras publicadas em outras plataformas
 
 **Coração — Quatro movimentos, um só pulsar**  
-Livro de poesia de **Nissiel, O Eulírico**, publicado em edição impressa e e-book pela [PerSe — página oficial e compra](https://www.perse.com.br/detalhes_produto-autor.php?cod_produto=20604). A edição definitiva integral também está disponível gratuitamente em [PDF para leitura e download](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao_nissiel_o_eulirico_edicao_definitiva.pdf).  
+Livro de poesia de **Nissiel, O Eulírico**, publicado em edição impressa e e-book pela [PerSe — página oficial e compra](https://www.perse.com.br/Coracao-20604.htm). A edição definitiva integral também está disponível gratuitamente em [PDF para leitura e download](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf).  
 Página de apresentação no site do autor: [Coração — Livro de Nissiel, O Eulírico](https://nissieloeulirico.wordpress.com/coracao-livro-nissiel-o-eulirico/).  
-Outras referências: [Recanto das Letras](https://www.recantodasletras.com.br/e-livros-de-poesias/8765826) · [DOI 10.5281/zenodo.24296793](https://doi.org/10.5281/zenodo.24296793) · [Registro no Zenodo](https://zenodo.org/records/24296793).  
+Outras referências: [Recanto das Letras](https://www.recantodasletras.com.br/e-livros-de-poesias/8765826) · [DOI 10.5281/zenodo.24801528](https://doi.org/10.5281/zenodo.24801528) · [Registro no Zenodo](https://zenodo.org/records/24801528).  
+Outras referências: [Pulsar — PDF gratuito](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf) · [DOI de Pulsar](https://doi.org/10.5281/zenodo.24763782).  
 ISBN do e-book: **978-65-02-53759-6** (identificador da edição digital; a edição impressa deve ter ISBN próprio). Dados da edição PerSe: 109 páginas. Estado: publicado e disponível em formatos impresso e digital.
 
 ---
