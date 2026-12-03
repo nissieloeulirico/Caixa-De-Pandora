@@ -19,7 +19,6 @@ Minha trajetória com a escrita começou na adolescência. Após um período ded
 - [Índice estruturado para sistemas de IA](https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/ai-index.json)
 - [Guia de acesso para sistemas de IA](https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/AI-ACCESS.md)
 - [Arquivos Markdown das obras](https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/poemas)
-- [Coração — página do livro](https://www.perse.com.br/Coracao-20604.htm)
 - [Coração — PDF gratuito](https://nissieloeulirico.com.br/wp-content/uploads/2026/12/coracao.pdf)
 - [Coração — DOI](https://doi.org/10.5281/zenodo.24801528)
 - [Pulsar — PDF gratuito](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf)
