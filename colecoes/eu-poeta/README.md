@@ -18,7 +18,7 @@ O primeiro livro da coleção. Uma obra poética organizada em quatro movimentos
 
 ### Publicação de *Coração*
 
-- [Ler ou baixar gratuitamente o e-book em PDF]( https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf )
+- [Ler ou baixar gratuitamente o e-book em PDF](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf)
 - [Registro DOI de Coração no Zenodo](https://doi.org/10.5281/zenodo.24801528)
 - [Edição na PerSe](https://www.perse.com.br/Coracao-20604.htm)
 - [Edição impressa no Clube de Autores](https://clubedeautores.com.br/livro/coracao-2)
