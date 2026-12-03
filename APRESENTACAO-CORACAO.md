@@ -20,7 +20,6 @@ A disponibilização gratuita permite que qualquer pessoa conheça a obra por in
 
 ## Conheça e adquira Coração
 
-- [Adquira seu exemplar na PerSe](https://www.perse.com.br/Coracao-20604.htm)
 - [Registro DOI da edição digital no Zenodo](https://doi.org/10.5281/zenodo.24801528)
 - [Página oficial do livro no site do autor](https://nissieloeulirico.wordpress.com/coracao-livro-nissiel-o-eulirico/)
 - [Apresentação completa no site](https://nissieloeulirico.wordpress.com/2026/11/19/um-primeiro-passo-coracao/)
