@@ -142,7 +142,7 @@ Coleção formada por três obras autônomas e relacionadas: **Coração**, **Pu
 
 2. **O pensamento e a organização da obra**  
    Apresentação filosófica e estrutural: [WordPress](https://nissieloeulirico.wordpress.com/pensamento-e-organizacao-da-obra/)  
-   Fonte documental: [PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md](PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md) · [Edição de leitura na biblioteca digital](https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/pensamento-e-organizacao-da-obra.html)
+   Fonte documental: [PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md](PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md) · [Edição de leitura na biblioteca digital](https://nissieloeulirico.com.br/pensamento-e-organizacao-da-obra/)
 
 ## 8. Memórias de composição
 
