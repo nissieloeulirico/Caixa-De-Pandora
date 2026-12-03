@@ -17,7 +17,6 @@ Esta página é o registro individual de *Coração* dentro da Caixa de Pandora.
 ## Acessar a publicação
 
 - [Ler ou baixar gratuitamente o e-book integral em PDF](https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf)
-- [Edição comercial na PerSe](https://www.perse.com.br/Coracao-20604.htm)
 - [Edição impressa no Clube de Autores](https://clubedeautores.com.br/livro/coracao-2)
 - [Página da obra no site oficial](https://nissieloeulirico.com.br/coracao-livro-nissiel-o-eulirico/)
 - [Repositório editorial de referência da obra](https://github.com/nissieloeulirico/Cora-o-)
