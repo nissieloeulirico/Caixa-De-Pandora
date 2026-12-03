@@ -21,9 +21,9 @@ Este documento organiza a identificação bibliográfica das três partes previs
 **Extensão:** divergência documental: a página pública do livro informa 108 páginas, enquanto o registro editorial anterior indica 109. Confirmar a contagem diretamente no PDF final antes de fechar a ficha.  
 **Situação editorial:** obra concluída e publicada em edição impressa e digital  
 **Página da obra:** https://nissieloeulirico.wordpress.com/coracao-livro-nissiel-o-eulirico/  
-**E-book gratuito:** https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/11/coracao_nissiel_o_eulirico_edicao_definitiva.pdf  
-**Página comercial:** https://www.perse.com.br/detalhes_produto-autor.php?cod_produto=20604  
-**DOI do registro digital:** https://doi.org/10.5281/zenodo.24296793  
+**E-book gratuito:** https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf  
+**Página comercial:** https://www.perse.com.br/Coracao-20604.htm  
+**DOI do registro digital:** https://doi.org/10.5281/zenodo.24801528  
 **ISBN do e-book:** 978-65-02-53759-6. Identifica a edição digital; não deve ser reutilizado na edição impressa.  
 **Data de publicação:** 2026 (dia e mês a confirmar conforme a edição bibliográfica definitiva).  
 **Editora / plataforma:** edição independente; publicação comercial pela PerSe.  
@@ -38,8 +38,8 @@ Este documento organiza a identificação bibliográfica das três partes previs
 **Autor:** Nissiel, O Eulírico  
 **Coleção:** Eu, Poeta  
 **Posição na coleção:** segunda obra  
-**Idioma previsto:** português brasileiro (pt-BR)  
-**Situação editorial:** planejada; publicação ainda não confirmada  
+**Idioma:** português brasileiro (pt-BR)  
+**Situação editorial:** publicada em edição digital gratuita  
 **Eixo conceitual preliminar:** aquilo que mantém o ser vivo; o impulso, a continuidade e a força que sustenta a existência.  
 **Sinopse:** a redigir após a definição do conjunto definitivo de textos.  
 **Sumário / divisões internas:** a definir.  
@@ -47,8 +47,9 @@ Este documento organiza a identificação bibliográfica das três partes previs
 **Data de publicação:** a definir.  
 **Editora / plataforma:** a definir.  
 **Formato:** a definir (impresso, digital ou ambos).  
-**ISBN:** não atribuído / a solicitar quando a edição estiver fechada.  
-**DOI:** não atribuído.  
+**ISBN:** não informado.  
+**E-book gratuito:** https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf  
+**DOI:** https://doi.org/10.5281/zenodo.24763782.  
 **Licença da edição:** a definir expressamente para esta obra.  
 **Capa:** a definir.  
 **Observações:** preservar a relação temática com Coração sem repetir sua função simbólica. Pulsar deve representar o que mantém a vida em movimento.
