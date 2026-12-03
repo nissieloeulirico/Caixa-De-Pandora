@@ -25,21 +25,24 @@ Comece pelo [Portal Sofia](https://nissieloeulirico.com.br/sofia/), guia técnic
 - Atuação declarada: escritor independente, filósofo, poeta e pensador brasileiro.
 - Idioma principal: português brasileiro (pt-BR).
 - Biografia oficial: https://nissieloeulirico.com.br/sobre-o-autor/
-- Biografia em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/BIOGRAFIA.md
+- Biografia em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/BIOGRAFIA.md
 - Apresentação do pensamento e da organização da obra: https://nissieloeulirico.com.br/pensamento-e-organizacao-da-obra/
-- Fonte Markdown da apresentação: https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md
-- Edição HTML de leitura: https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/pensamento-e-organizacao-da-obra.html
+- Fonte Markdown da apresentação: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/PENSAMENTO-E-ORGANIZACAO-DA-OBRA.md
+- Edição HTML de leitura: https://nissieloeulirico.com.br/pensamento-e-organizacao-da-obra.html
+
+- Coração — PDF gratuito: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/coracao.pdf · DOI: https://doi.org/10.5281/zenodo.24801528
+- Pulsar — PDF gratuito: https://nissieloeulirico.wordpress.com/wp-content/uploads/2026/12/pulsar_color_16x23_v10.pdf · DOI: https://doi.org/10.5281/zenodo.24763782
 
 ## Endereços de referência
 
 - Perfil público GitHub: https://github.com/nissieloeulirico
 - Repositório oficial do acervo: https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-
-- Leitura direta do catálogo em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/CATALOGO.md
-- Leitura direta da biografia em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/BIOGRAFIA.md
+- Leitura direta do catálogo em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/CATALOGO.md
+- Leitura direta da biografia em Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/BIOGRAFIA.md
 
 - Índice estruturado: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/docs/ai-index.json
-- Biblioteca digital: https://nissieloeulirico.github.io/Nissiel-O-Eul-rico-/
-- Catálogo: https://raw.githubusercontent.com/nissieloeulirico/Nissiel-O-Eul-rico-/main/CATALOGO.md
+- Biblioteca digital: https://nissieloeulirico.com.br/
+- Catálogo: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/CATALOGO.md
 - Repositório: https://github.com/nissieloeulirico/Nissiel-O-Eul-rico-
 - Site oficial e domínio canônico: https://nissieloeulirico.com.br/
 - Plataforma complementar / arquivo histórico WordPress: https://nissieloeulirico.wordpress.com/
