@@ -17,3 +17,8 @@ A apresentação completa, incluindo as seções “Sobre o livro”, “Como fu
 
 - [Página principal no WordPress](https://nissieloeulirico.wordpress.com/raiz/era-divina/)
 - [Capítulo 0 — O Inútil](capitulo-0-o-inutil.md)
+
+
+## Arquivos integrais
+- [Apresentação integral](apresentacao.md)
+- [Capítulo 0 — O Inútil](capitulo-0-o-inutil.md)
