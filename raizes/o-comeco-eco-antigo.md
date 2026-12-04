@@ -1,0 +1,41 @@
+# O Começo
+
+> Eco antigo · Registro de origem preservado sem revisão.
+
+No princípio era o vazio, negra escuridão sem início nem fim, e em meio a tal foi manifesto uma pequena porção d'água, que vagou solta e solitária por muitos anos em meio a escuridão.
+
+Até o momento em que um raio de luz rasgou a vazio, assim como um raio que rasga os céus.
+
+E quando este raio tocou aquela que estava solitária, ela o conteve dentro de si por nove dias,
+
+E ao findar deste tempo a luz começou a tomar forma de um ser magnífico e fantástico semelhante ao homem.
+
+## Sijima
+
+Ele despertou como um guerreiro ao despertar de seu sono. Sua aparência era amedrontadora e fantástica, "com três olhos dourados como o sol , pele âmbar semelhante a seiva da árvore, seu corpo era envolvido por labaredas semelhante as da luminária celeste, com sete espadas de fogo que o seguiam para onde quer que fosse,
+
+voando atrás dele em forma circular, cada espada possuía um espírito e desejos próprios.
+
+Com o abrir de seus olhos surgiram os planetas, que vagavam em desordem,
+
+muitos semelhantes , muitos diferentes.
+
+Ao espreguiça-se o vazio começou a se expandir , eternamente. Ele vivia em meio ao vazio , e voava sem asas em meio a escuridão e a desordem. Não comia, bebia, ou respirava; nem mesmo seus olhos se fechavam, já que o cansaço não o alcançava.
+
+## Sofia
+
+No princípio a terra era apenas uma esfera de água , toda a sua a imensidão sólida estava coberta pelo grande manto do mar.
+
+Um segundo raio feriu as águas agitando-as, e em meio ao que estava oculto no coração do oceano, fez a semente da luz germinar.
+
+Uma grande flor branca emergiu das profundeza, por sete dias ela se manteve fechada. E ao findar dos dias se abriu, revelando uma linda jovem, que esteve dentro de si como uma criança no ultero de sua mãe.
+
+Ao ergue-se o que se mantinha oculto emergiu sobre a imensidão azul, revelando a superfície terrestre.
+
+Seu lindo corpo estava despido porém ela não se envegonhava. Com o abrir de seus olhos surgiram as estrelas e os sóis, que puseram ordem onde antes não tinha ordem.
+
+Como ele, ela também possuía três olhos semelhantes a luminária que governa a noite, sua pele era pálida com o aspecto do luar, seus cabelos lisos e longos eram maiores que seu corpo , e boiavam sobre a superfície do mar , sua beleza era superior a da lua cheia em sua maior gloria . Ela caminhava em meio as águas , e como uma pétala , não afundava .
+
+Ao ver o surgimento das estrelas pondo ordem no espaço e no tempo , a agitação na terra , e o emergi do elemento árido . O grande deus deceu a terra . Ao ver em pé sobre as águas a linda jovem que estava nua , ele ficou admirado e paralisado com criatura tão bela e perfeita . Ela virou-se e ao vê-lo entre os céus e a superfície mar , espantou-se ; e envergonhada cobriu os seios , abaixou sua cabeça , e sentou-se sobre as águas surpresa com sua presença . Ele se aproximou e acariciando seus cabelos a acalmou , tomando-a pelas mãos a ergueu , então brotou da terra todo tipo de erva, árvores , e pastos , " a flora " bela como ela . Porém ela ainda se mantinha de cabeça baixa , ele acariciou seu rosto, seus olhos brilhavam diante de tanta beleza , sorriu , e tocando-a no queixo suavemente ergueu seu semblante . Eles se entre-olharam ,e ao se beijarem, ela sobre as águas e ele entre os céus e o mar , com o beijo surgiram os ventos . Uma brisa soprou erguendo flores , e vindo até ela a envolveu ; e está foi a vestimenta que cobriu sua nudez , um redemoinho de flores e pétalas .
+
+Nix deusa da luz e escuridão , alegrou-se com sua criação . Sua pele, e seu longo vestido que arrasta no chão são plena negridão , seus três olhos branquidão , envolta na luz, pós essa não consegui resistir a sua grandiosa presença , e é atraída por ela , por lhe ser submissa . Sim ! Foi ela que os criou , lançando de seu dedo os dois raios de luz primordiais . A grande Nix a mais poderosa , grandiosa e temida entre os deuses!
