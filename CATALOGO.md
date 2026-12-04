@@ -265,3 +265,8 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
 4. **Divina Aventura** · Eco antigo (narrativa mitológica)  
    Registro preservado: [Site oficial — Raiz](https://nissieloeulirico.com.br/raiz/divina-aventura-eco-antigo/) · [WordPress — Raiz](https://nissieloeulirico.wordpress.com/raiz/divina-aventura-eco-antigo/)  
    Arquivo-fonte: [raizes/divina-aventura-eco-antigo.md](raizes/divina-aventura-eco-antigo.md). Texto preservado como documento de origem, sem revisão.
+
+
+5. **Homem elegante** · Eco antigo (Dark Horror)  
+   Texto: *Desperta*. Registro preservado: [Site oficial — Raiz](https://nissieloeulirico.com.br/raiz/homem-elegante-eco-antigo/) · [WordPress — Raiz](https://nissieloeulirico.wordpress.com/raiz/homem-elegante-eco-antigo/)  
+   Arquivo-fonte: [raizes/homem-elegante-eco-antigo.md](raizes/homem-elegante-eco-antigo.md). Texto preservado sem revisão.
