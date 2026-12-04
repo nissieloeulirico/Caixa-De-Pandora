@@ -18,3 +18,15 @@ Ele lhe deu liberdade de pensamento. Mas o que ocorreria, se também lhe desse u
 4. Espaço vazio
 
 > Os capítulos completos serão preservados em arquivos individuais. Este registro não classifica a obra como concluída nem como versão definitiva.
+
+
+## Capítulos integrais publicados
+
+Os quatro capítulos estão preservados em arquivos individuais:
+
+1. [O criador e a criatura](o-criador-e-a-criatura.md) — [WordPress](https://nissieloeulirico.wordpress.com/raiz/gota-de-orvalho/o-criador-e-a-criatura/)
+2. [A Pulsar](a-pulsar.md) — [WordPress](https://nissieloeulirico.wordpress.com/raiz/gota-de-orvalho/a-pulsar/)
+3. [Lugar](lugar.md) — [WordPress](https://nissieloeulirico.wordpress.com/raiz/gota-de-orvalho/lugar/)
+4. [Espaço vazio](espaco-vazio.md) — [WordPress](https://nissieloeulirico.wordpress.com/raiz/gota-de-orvalho/espaco-vazio/)
+
+A obra permanece em construção. Os textos foram preservados conforme enviados, incluindo os marcadores de imagem e a nota autoral do primeiro capítulo.
