@@ -887,6 +887,29 @@
         "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/raizes/valentim-senhor-da-guerra-sinopse-e-carta.md"
       ],
       "workId": "NISSIEL:RAIZ:VALENTIM-SENHOR-DA-GUERRA-SINOPSE-E-CARTA"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Agra Imperial — versão antiga",
+      "genre": "bestiário · registro histórico",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-3172-7743"
+        ]
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/agra-imperial-versao-antiga.md",
+      "encodingFormat": "text/markdown",
+      "sameAs": [
+        "https://nissieloeulirico.com.br/raiz/agra-imperial-versao-antiga/",
+        "https://nissieloeulirico.wordpress.com/raiz/agra-imperial-versao-antiga/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/raizes/agra-imperial-versao-antiga.md"
+      ],
+      "workId": "NISSIEL:RAIZ:AGRA-IMPERIAL-VERSAO-ANTIGA",
+      "description": "Versão antiga da Agra Imperial, preservada em Raiz sem revisão e sem substituir o conteúdo mais atual."
     }
   ],
   "about": {
