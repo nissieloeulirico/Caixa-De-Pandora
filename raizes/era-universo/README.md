@@ -8,9 +8,11 @@ Nada em especial, apenas rascunhos sobre os sistemas da minha coletânea "Era", 
 
 *As descrições aqui presente estão sujeitas a mudanças.*
 
-## Capítulos
+## Registros
 
-Os capítulos e registros serão acrescentados nesta pasta conforme forem enviados e organizados.
+- [Animais](animais.md) — fichas e descrições das espécies.
+
+Novos registros serão acrescentados nesta pasta conforme forem enviados e organizados.
 
 ---
 
