@@ -844,6 +844,27 @@
         "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/raizes/homem-elegante-eco-antigo.md"
       ],
       "workId": "NISSIEL:RAIZ:HOMEM-ELEGANTE-ECO-ANTIGO"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Rosa do Inferno",
+      "alternateName": "Capítulo revisado",
+      "genre": "rascunho revisado · Horror",
+      "description": "Pequena apresentação do universo de Era, centrada em Hannah. Preservado em Raiz como rascunho revisado; não é classificado como versão definitiva.",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/"
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno-capitulo-revisado.md",
+      "encodingFormat": "text/markdown",
+      "sameAs": [
+        "https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno-capitulo-revisado/",
+        "https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno-capitulo-revisado/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/raizes/a-rosa-do-inferno-capitulo-revisado.md"
+      ],
+      "workId": "NISSIEL:RAIZ:A-ROSA-DO-INFERNO-CAPITULO-REVISADO"
     }
   ],
   "about": {
