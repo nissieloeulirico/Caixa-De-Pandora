@@ -823,6 +823,27 @@
         "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/raizes/divina-aventura-eco-antigo.md"
       ],
       "workId": "NISSIEL:RAIZ:DIVINA-AVENTURA-ECO-ANTIGO"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Homem elegante",
+      "alternateName": "Desperta",
+      "genre": "registro de origem · Dark Horror",
+      "description": "Narrativa antiga de horror preservada no Raiz em sua forma recebida, sem revisão.",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/"
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/homem-elegante-eco-antigo.md",
+      "encodingFormat": "text/markdown",
+      "sameAs": [
+        "https://nissieloeulirico.com.br/raiz/homem-elegante-eco-antigo/",
+        "https://nissieloeulirico.wordpress.com/raiz/homem-elegante-eco-antigo/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/raizes/homem-elegante-eco-antigo.md"
+      ],
+      "workId": "NISSIEL:RAIZ:HOMEM-ELEGANTE-ECO-ANTIGO"
     }
   ],
   "about": {
