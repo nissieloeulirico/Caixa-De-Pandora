@@ -275,3 +275,7 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
 6. **A Rosa do Inferno** · Capítulo revisado (Horror; rascunho do universo de Era)  
    Registro preservado em Raiz: [WordPress](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno-capitulo-revisado/) · [Site oficial](https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno-capitulo-revisado/)  
    Arquivo-fonte: [raizes/a-rosa-do-inferno-capitulo-revisado.md](raizes/a-rosa-do-inferno-capitulo-revisado.md). Capítulo recebido como revisado, mas mantido no arquivo de rascunhos; não classificado como versão definitiva.
+
+7. **Valentim, o Senhor da Guerra** · Sinopse e Capítulo 1: Carta (fantasia épica; universo de Era)
+   Registro preservado em Raiz: [Site oficial](https://nissieloeulirico.com.br/raiz/valentim-senhor-da-guerra-sinopse-e-carta/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/valentim-senhor-da-guerra-sinopse-e-carta/)
+   Arquivo-fonte: [raizes/valentim-senhor-da-guerra-sinopse-e-carta.md](raizes/valentim-senhor-da-guerra-sinopse-e-carta.md). Sinopse e carta preservadas conforme recebidas, sem revisão; registro de origem, não versão definitiva.
