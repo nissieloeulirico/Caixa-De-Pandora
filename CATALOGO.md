@@ -279,3 +279,7 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
 7. **Valentim, o Senhor da Guerra** · Sinopse e Capítulo 1: Carta (fantasia épica; universo de Era)
    Registro preservado em Raiz: [Site oficial](https://nissieloeulirico.com.br/raiz/valentim-senhor-da-guerra-sinopse-e-carta/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/valentim-senhor-da-guerra-sinopse-e-carta/)
    Arquivo-fonte: [raizes/valentim-senhor-da-guerra-sinopse-e-carta.md](raizes/valentim-senhor-da-guerra-sinopse-e-carta.md). Sinopse e carta preservadas conforme recebidas, sem revisão; registro de origem, não versão definitiva.
+
+8. **Agra Imperial — versão antiga** · Bestiário; registro histórico de uma descrição anterior da criatura.
+   Registro preservado em Raiz: [Site oficial](https://nissieloeulirico.com.br/raiz/agra-imperial-versao-antiga/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/agra-imperial-versao-antiga/)
+   Arquivo-fonte: [raizes/agra-imperial-versao-antiga.md](raizes/agra-imperial-versao-antiga.md). Preservado sem revisão e sem substituir a descrição mais atual.
