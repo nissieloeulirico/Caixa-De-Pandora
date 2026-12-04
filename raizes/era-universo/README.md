@@ -12,7 +12,7 @@ Nada em especial, apenas rascunhos sobre os sistemas da minha coletânea "Era", 
 
 - [Animais](animais.md) — fichas e descrições das espécies.
 
-Novos registros serão acrescentados nesta pasta conforme forem enviados e organizados.
+- [Sistema mágico — 7 Corpos](sistema-magico-7-corpos.md) — descrição da ciência dos sete corpos.\n\nNovos registros serão acrescentados nesta pasta conforme forem enviados e organizados.
 
 ---
 
