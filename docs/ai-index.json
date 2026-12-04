@@ -910,6 +910,29 @@
       ],
       "workId": "NISSIEL:RAIZ:AGRA-IMPERIAL-VERSAO-ANTIGA",
       "description": "Versão antiga da Agra Imperial, preservada em Raiz sem revisão e sem substituir o conteúdo mais atual."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "O Anjo e a donzela",
+      "genre": "narrativa",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-3172-7743"
+        ]
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/o-anjo-e-a-donzela.md",
+      "encodingFormat": "text/markdown",
+      "sameAs": [
+        "https://nissieloeulirico.com.br/raiz/o-anjo-e-a-donzela/",
+        "https://nissieloeulirico.wordpress.com/raiz/o-anjo-e-a-donzela/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/raizes/o-anjo-e-a-donzela.md"
+      ],
+      "workId": "NISSIEL:RAIZ:O-ANJO-E-A-DONZELA",
+      "description": "Narrativa preservada em Raiz conforme enviada pelo autor, sem revisão."
     }
   ],
   "about": {
