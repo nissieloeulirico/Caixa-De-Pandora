@@ -16,10 +16,10 @@ Venha aventura-se nesse novo e fantastico mundo de "semideuses", anjos, demonios
 A apresentação completa, incluindo as seções “Sobre o livro”, “Como funciona os poderes?”, “O que é Era?”, a conclusão sobre Vishnu, Brahma e os Renegados, e as observações sobre o sistema autoral de escrita, está preservada na página WordPress.
 
 - [Página principal no WordPress](https://nissieloeulirico.wordpress.com/raiz/era-divina/)
-- [Capítulo 0 — O Inútil](capitulo-0-o-inutil.md)
 
 
 ## Arquivos integrais
 - [Apresentação integral](apresentacao.md)
 - [Capítulo 0 — A Incapaz](capitulo-0-o-inutil.md)
-- [Capítulo 2 — Iluminados e Anátema, o Filho da Violência](capitulo-2-iluminados-e-anatema.md)
+- [Capítulo 2 — O Perdedor e a Bailarina](capitulo-2-o-perdedor-e-a-bailarina.md)
+- [Capítulo 3 — Iluminados e Anátema, o Filho da Violência](capitulo-3-iluminados-e-anatema.md)
