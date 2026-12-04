@@ -1,4 +1,4 @@
-# Capítulo 0 — O Inútil
+# Capítulo 0 — A Incapaz
 
 **Obra:** Era Divina  
 **Autor:** Nissiel, O Eulírico  
@@ -6,7 +6,7 @@
 
 > Fonte textual capturada da página WordPress após publicação. O texto foi estruturado em blocos Gutenberg; para conferência da apresentação original, consulte a página pública.
 
-<!-- wp:paragraph --><p>"Muitos são chamados, mas poucos são escolhidos."</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Cap 0: O Inútil</h2><!-- /wp:heading --><!-- wp:heading --><h2>PRIMEIRA PARTE: APRESENTAÇÃO</h2><!-- /wp:heading -->
+<!-- wp:paragraph --><p>"Muitos são chamados, mas poucos são escolhidos."</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Cap 0: A Incapaz</h2><!-- /wp:heading --><!-- wp:heading --><h2>PRIMEIRA PARTE: APRESENTAÇÃO</h2><!-- /wp:heading -->
 <p>Me lembro como se fosse hoje... Daquele dia; no qual "Ele" me intimou a me torna uma defensora... Uma Iluminada, a carregar no seio a honra, "nos olhos" o poder... e nos ombros o nome de um deus.</p>
 <p>Era outro dia rotineiro, porem não qualquer dia, e sim final de semana.</p>
 <p>¡Ah! Era como se a brisa refrescante da manhã vinhesse correndo ao nosso encontro, esbarrando em troncos de arvores, nas folhas, trupicando em pedras, se enroscando em arbustos espinhosos todo desastrado, e em tudo mais o que havia na floresta que nos circundava, ignorando absolutamente tudo em sua correria só pra nos abraçar... Como Uma Gentil, Meiga E Brincalhona Criança! Como Se Fosse Meu Be[...] o bebe... que meu ventre foi incapaz de salvar... A decendecia... A memória... A chama; de meu falecido amado... Que Deixei... Para SEMPRE, se apagar.</p>
