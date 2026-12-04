@@ -783,6 +783,46 @@
         "name": "Eu, Poeta",
         "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/colecoes/eu-poeta/README.md"
       }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "O Começo",
+      "genre": "registro de origem · cosmogonia",
+      "description": "Eco antigo preservado no Raiz como documento de origem, sem revisão.",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/"
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/o-comeco-eco-antigo.md",
+      "encodingFormat": "text/markdown",
+      "sameAs": [
+        "https://nissieloeulirico.com.br/raiz/o-comeco-eco-antigo/",
+        "https://nissieloeulirico.wordpress.com/raiz/o-comeco-eco-antigo/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/raizes/o-comeco-eco-antigo.md"
+      ],
+      "workId": "NISSIEL:RAIZ:O-COMECO-ECO-ANTIGO"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Divina Aventura",
+      "genre": "registro de origem · narrativa mitológica",
+      "description": "Narrativa mitológica antiga preservada no Raiz em sua forma recebida, sem revisão.",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/"
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/divina-aventura-eco-antigo.md",
+      "encodingFormat": "text/markdown",
+      "sameAs": [
+        "https://nissieloeulirico.com.br/raiz/divina-aventura-eco-antigo/",
+        "https://nissieloeulirico.wordpress.com/raiz/divina-aventura-eco-antigo/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/raizes/divina-aventura-eco-antigo.md"
+      ],
+      "workId": "NISSIEL:RAIZ:DIVINA-AVENTURA-ECO-ANTIGO"
     }
   ],
   "about": {
