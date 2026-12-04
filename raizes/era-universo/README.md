@@ -1,0 +1,17 @@
+# Era Universo
+
+> Arquivo de rascunhos sobre os sistemas da coletânea Era.
+
+## Sinopse
+
+Nada em especial, apenas rascunhos sobre os sistemas da minha coletânea "Era", pra que assim possa me localizar melhor.
+
+*As descrições aqui presente estão sujeitas a mudanças.*
+
+## Capítulos
+
+Os capítulos e registros serão acrescentados nesta pasta conforme forem enviados e organizados.
+
+---
+
+Arquivo de trabalho em desenvolvimento. Preservar os registros sem revisão, salvo pedido explícito do autor.
