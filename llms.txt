@@ -122,3 +122,12 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 - Anjo Rebelde & Dá-me o Teu... e o Meu te Darei — dois poemas, uma origem e duas manifestações do desejo: https://nissieloeulirico.com.br/2026/12/01/anjo-rebelde-da-me-o-teu-e-o-meu-te-darei/
 - WordPress: https://nissieloeulirico.wordpress.com/2026/12/01/anjo-rebelde-da-me-o-teu-e-o-meu-te-darei/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/entrelinhas/anjo-rebelde-e-da-me-o-teu-e-o-meu-te-darei.md
+
+
+## Raízes · Ecos antigos
+- O Começo — cosmogonia antiga, registro de origem: https://nissieloeulirico.com.br/raiz/o-comeco-eco-antigo/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/o-comeco-eco-antigo/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/o-comeco-eco-antigo.md
+- Divina Aventura — narrativa mitológica antiga, registro de origem: https://nissieloeulirico.com.br/raiz/divina-aventura-eco-antigo/
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/divina-aventura-eco-antigo/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/divina-aventura-eco-antigo.md
