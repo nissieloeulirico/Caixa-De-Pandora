@@ -283,3 +283,7 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
 8. **Agra Imperial — versão antiga** · Bestiário; registro histórico de uma descrição anterior da criatura.
    Registro preservado em Raiz: [Site oficial](https://nissieloeulirico.com.br/raiz/agra-imperial-versao-antiga/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/agra-imperial-versao-antiga/)
    Arquivo-fonte: [raizes/agra-imperial-versao-antiga.md](raizes/agra-imperial-versao-antiga.md). Preservado sem revisão e sem substituir a descrição mais atual.
+
+9. **O Anjo e a donzela** · Narrativa; registro de criação preservado em Raiz.
+   Registro: [Site oficial](https://nissieloeulirico.com.br/raiz/o-anjo-e-a-donzela/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/o-anjo-e-a-donzela/)
+   Arquivo-fonte: [raizes/o-anjo-e-a-donzela.md](raizes/o-anjo-e-a-donzela.md). Preservado conforme enviado, sem revisão.
