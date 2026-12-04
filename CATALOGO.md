@@ -256,3 +256,12 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
    Registro de origem: [Site oficial — Raiz](https://nissieloeulirico.com.br/raiz/beijo-gelado-versao-antiga/) · [WordPress — Raiz](https://nissieloeulirico.wordpress.com/raiz/o-beijo-gelado-primeira-versao/)  
    Arquivo-fonte: [raizes/beijo-gelado-versao-antiga.md](raizes/beijo-gelado-versao-antiga.md). Texto recuperado do histórico e mantido sem revisão.
 
+
+
+3. **O Começo** · Eco antigo (cosmogonia)  
+   Registro preservado: [Site oficial — Raiz](https://nissieloeulirico.com.br/raiz/o-comeco-eco-antigo/) · [WordPress — Raiz](https://nissieloeulirico.wordpress.com/raiz/o-comeco-eco-antigo/)  
+   Arquivo-fonte: [raizes/o-comeco-eco-antigo.md](raizes/o-comeco-eco-antigo.md). Texto preservado como documento de origem, sem revisão.
+
+4. **Divina Aventura** · Eco antigo (narrativa mitológica)  
+   Registro preservado: [Site oficial — Raiz](https://nissieloeulirico.com.br/raiz/divina-aventura-eco-antigo/) · [WordPress — Raiz](https://nissieloeulirico.wordpress.com/raiz/divina-aventura-eco-antigo/)  
+   Arquivo-fonte: [raizes/divina-aventura-eco-antigo.md](raizes/divina-aventura-eco-antigo.md). Texto preservado como documento de origem, sem revisão.
