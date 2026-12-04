@@ -270,3 +270,8 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
 5. **Homem elegante** · Eco antigo (Dark Horror)  
    Texto: *Desperta*. Registro preservado: [Site oficial — Raiz](https://nissieloeulirico.com.br/raiz/homem-elegante-eco-antigo/) · [WordPress — Raiz](https://nissieloeulirico.wordpress.com/raiz/homem-elegante-eco-antigo/)  
    Arquivo-fonte: [raizes/homem-elegante-eco-antigo.md](raizes/homem-elegante-eco-antigo.md). Texto preservado sem revisão.
+
+
+6. **A Rosa do Inferno** · Capítulo revisado (Horror; rascunho do universo de Era)  
+   Registro preservado em Raiz: [WordPress](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno-capitulo-revisado/) · [Site oficial](https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno-capitulo-revisado/)  
+   Arquivo-fonte: [raizes/a-rosa-do-inferno-capitulo-revisado.md](raizes/a-rosa-do-inferno-capitulo-revisado.md). Capítulo recebido como revisado, mas mantido no arquivo de rascunhos; não classificado como versão definitiva.
