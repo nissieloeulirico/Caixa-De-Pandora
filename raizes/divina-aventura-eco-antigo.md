@@ -2,6 +2,8 @@
 
 > Eco antigo · Narrativa mitológica preservada sem revisão.
 
+**Tema:** Divina Aventura
+
 ## A DEUSA
 
 No início dos tempos não havia nada, apenas água... E das águas emergiu uma grande flor cujo o interior é vermelho e o exterior branco. Durante milênios a flor se manteve fechada, gerando dentro de si a mais majestosa das criaturas, e ao se abrir, revelou em seu interior a mais bela e gloriosa das deusas, que nua se erguerá e se espreguiçara, como quem desperta de um sono profundo, e ao fazer isso criou sem perceber um grande pássaro sego de carvão, com peitoral colorido, que com suas asas cobre todo o mundo como com um coberto, trazendo a noite que é responsável por rejuvenescer e revigorar os homens cansados... E ao abrir suavemente seus olhos prateados criou uma carruagem puxada por 7 esplêndidas éguas de prata, com cascos de vidro inquebrável e 4 olhos de diamante cada, de modo que viam quase tudo a sua volta.
