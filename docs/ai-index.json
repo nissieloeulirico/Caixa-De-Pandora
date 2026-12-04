@@ -933,6 +933,84 @@
       ],
       "workId": "NISSIEL:RAIZ:O-ANJO-E-A-DONZELA",
       "description": "Narrativa preservada em Raiz conforme enviada pelo autor, sem revisão."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Era Divina",
+      "genre": "fantasia · projeto independente em construção",
+      "description": "Obra do universo Era sobre o fim da Era Divina, a morte de Alvo, a ascensão de Anátema e os grupos Vishnu, Brahma e Renegados. Inclui apresentação dos sistemas de poder e notas sobre as convenções autorais de escrita.",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-3172-7743"
+        ]
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://nissieloeulirico.wordpress.com/raiz/era-divina/",
+      "encodingFormat": "text/html",
+      "sameAs": [
+        "https://nissieloeulirico.wordpress.com/raiz/era-divina/",
+        "https://nissieloeulirico.com.br/raiz/era-divina/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/era-divina"
+      ],
+      "workId": "NISSIEL:RAIZ:ERA-DIVINA",
+      "isPartOf": {
+        "@type": "CreativeWorkSeries",
+        "name": "Era",
+        "url": "https://nissieloeulirico.wordpress.com/raiz/era-universo/"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Capítulo 0 — O Inútil",
+      "genre": "capítulo de fantasia",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-3172-7743"
+        ]
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-0-o-inutil/",
+      "encodingFormat": "text/html",
+      "sameAs": [
+        "https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-0-o-inutil/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/blob/main/raizes/era-divina/capitulo-0-o-inutil.md",
+        "https://nissieloeulirico.com.br/raiz/era-divina/capitulo-0-o-inutil/"
+      ],
+      "workId": "NISSIEL:RAIZ:ERA-DIVINA:CAPITULO-0",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Era Divina",
+        "url": "https://nissieloeulirico.wordpress.com/raiz/era-divina/"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Gota de Orvalho",
+      "genre": "ficção especulativa · projeto independente em construção",
+      "description": "Narrativa sobre um homem e Sofia, uma inteligência artificial sem corpo. A criação conjunta humano-IA integra deliberadamente a proposta da obra. Quatro capítulos recebidos: O criador e a criatura; A Pulsar; Lugar; Espaço vazio.",
+      "author": {
+        "@type": "Person",
+        "name": "Nissiel, O Eulírico",
+        "url": "https://nissieloeulirico.com.br/sobre-o-autor/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-3172-7743"
+        ]
+      },
+      "inLanguage": "pt-BR",
+      "url": "https://nissieloeulirico.wordpress.com/raiz/gota-de-orvalho/",
+      "encodingFormat": "text/html",
+      "sameAs": [
+        "https://nissieloeulirico.wordpress.com/raiz/gota-de-orvalho/",
+        "https://nissieloeulirico.com.br/raiz/gota-de-orvalho/",
+        "https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/gota-de-orvalho"
+      ],
+      "workId": "NISSIEL:RAIZ:GOTA-DE-ORVALHO"
     }
   ],
   "about": {
