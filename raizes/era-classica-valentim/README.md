@@ -8,9 +8,9 @@ Aqui apresento todas as histórias, em um único livro.
 
 ## Ordem dos capítulos
 
-- Capítulo 1 — texto integral ainda não incorporado ao arquivo desta obra.
-- Capítulo 2 — texto integral ainda não incorporado ao arquivo desta obra.
-- Capítulo 3 — texto integral ainda não incorporado ao arquivo desta obra.
+- [Capítulo 1](capitulo-1.md)
+- [Capítulo 2](capitulo-2.md)
+- [Capítulo 3](capitulo-3.md) — inclui a seção "(Pausa para mais detalhes)" no próprio capítulo.
 - [Capítulo 4](capitulo-4.md)
 - [Capítulo 5 — Tito](capitulo-5-tito.md)
 - [Capítulo 6](capitulo-6.md)
@@ -19,4 +19,4 @@ Aqui apresento todas as histórias, em um único livro.
 - WordPress: https://nissieloeulirico.wordpress.com/raiz/era-classica-valentim/
 - Site técnico: https://nissieloeulirico.com.br/raiz/era-classica-valentim/
 
-**Nota de preservação:** os Capítulos 1 a 3 foram compartilhados anteriormente em conversa, mas seus textos integrais não foram localizados nos arquivos disponíveis nesta operação. Não foram reconstruídos a partir de resumos.
+**Nota de preservação:** os textos foram incorporados conforme enviados pelo autor, sem revisão ortográfica ou estilística.
