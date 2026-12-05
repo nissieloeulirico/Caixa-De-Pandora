@@ -13,6 +13,7 @@ Aqui apresento todas as histórias, em um único livro.
 - Capítulo 3 — texto integral ainda não incorporado ao arquivo desta obra.
 - [Capítulo 4](capitulo-4.md)
 - [Capítulo 5 — Tito](capitulo-5-tito.md)
+- [Capítulo 6](capitulo-6.md)
 
 ## Publicação
 - WordPress: https://nissieloeulirico.wordpress.com/raiz/era-classica-valentim/
