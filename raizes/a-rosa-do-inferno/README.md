@@ -179,10 +179,13 @@ Contrariando tudo e todos.
 As três flores se abririam.
 
 
-## Ato 1
 
-1. Páginas do diário — O Pai
-2. [Meninas Medrosas](https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/meninas-medrosas/)
 
-Índice do ato: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/
-Fonte Markdown do segundo texto: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/meninas-medrosas.md
+## Ato 1 — O início do fim
+
+1. Páginas do diário — O Pai.
+2. [Meninas Medrosas](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/meninas-medrosas/).
+3. [O início do fim — A Mãe](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-inicio-do-fim/).
+4. [Aquela que se curva — Irene](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/aquela-que-se-curva/).
+
+O Ato 1 é organizado em atos e textos internos, não em capítulos.
