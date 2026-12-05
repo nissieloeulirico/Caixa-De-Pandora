@@ -192,3 +192,8 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 ## Era Divina — texto independente
 - A criação — Segundo contam os Alvinos: https://nissieloeulirico.wordpress.com/raiz/era-divina/a-criacao-segundo-contam-os-alvinos/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-divina/a-criacao-segundo-contam-os-alvinos.md
+
+
+## Era Divina — narrativa independente
+- Início — O Trapaceiro: https://nissieloeulirico.wordpress.com/raiz/era-divina/inicio-o-trapaceiro/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-divina/inicio-o-trapaceiro.md
