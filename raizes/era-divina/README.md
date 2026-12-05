@@ -8,6 +8,7 @@
 
 - [Prelúdio](preludio.md) — “Muitos são chamados, mas poucos são escolhidos.”
 - [Capítulo 0 — A Incapaz](capitulo-0-a-incapaz.md) — narrativa independente.
+- [A criação — Segundo contam os Alvinos](a-criacao-segundo-contam-os-alvinos.md) — texto independente.
 - **Capítulo 1**
   - [Parte 0 — Apresentação: Iluminados e Anátema, o Filho da Violência](capitulo-1-parte-0-apresentacao.md)
   - [Parte 1 — O Perdedor e a Bailarina](capitulo-1-parte-1-o-perdedor-e-a-bailarina.md)
