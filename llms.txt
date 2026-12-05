@@ -187,3 +187,8 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 - Capítulo 1, Parte 1 — O Perdedor e a Bailarina: https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-1/capitulo-1-parte-1-o-perdedor-e-a-bailarina/
 - Profecia: https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-1/profecia/
 - Capítulo 1, Parte 2 — Demônios: https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-1/capitulo-1-parte-2-demonios/
+
+
+## Era Divina — texto independente
+- A criação — Segundo contam os Alvinos: https://nissieloeulirico.wordpress.com/raiz/era-divina/a-criacao-segundo-contam-os-alvinos/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/era-divina/a-criacao-segundo-contam-os-alvinos.md
