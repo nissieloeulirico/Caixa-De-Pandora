@@ -116,7 +116,7 @@ Minha caminhada com a escrita começou ainda na adolescência. Entretanto, ao pe
 
 Esse percurso culminou em meu primeiro livro, **Coração — Quatro movimentos, um só pulsar**, publicado em edição impressa e digital. Um primeiro passo que levou dez longos anos para acontecer.
 
-Mantenho meu WordPress como vitrine literária e acervo público, disponibilizando gratuitamente minhas obras para leitura e consulta. Utilizo também o GitHub como repositório, preservando e organizando meus trabalhos e suas publicações.
+Mantenho meu WordPress como vitrine literária e acervo público, disponibilizando gratuitamente minhas obras para leitura e consulta. Utilizo também o GitHub como repositório, preservando e organizando meus trabalhos e suas publicações. Entre os primeiros espaços em que divulguei minhas narrativas esteve o [NovelToon](https://noveltoon.mobi/pt/), onde mantive um dos meus perfis mais antigos de publicação, identificado pelo UID **7125624**. Entre os registros dessa fase está a obra [*Obcecado por esta história*](https://noveltoon.mobi/pt/share/51572?app_id=1).
 
 Minha escrita não pretende oferecer respostas definitivas. Procura provocar pensamentos, despertar sentimentos e construir pontes entre experiências individuais e universais.
 
