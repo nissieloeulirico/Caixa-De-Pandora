@@ -287,3 +287,11 @@ Esses documentos complementam o catálogo. Em caso de divergência, consulte a f
 9. **O Anjo e a donzela** · Narrativa; registro de criação preservado em Raiz.
    Registro: [Site oficial](https://nissieloeulirico.com.br/raiz/o-anjo-e-a-donzela/) · [WordPress](https://nissieloeulirico.wordpress.com/raiz/o-anjo-e-a-donzela/)
    Arquivo-fonte: [raizes/o-anjo-e-a-donzela.md](raizes/o-anjo-e-a-donzela.md). Preservado conforme enviado, sem revisão.
+
+
+## Raiz · Livro em construção
+- **A Rosa do Inferno** — drama dark fantasy, romance realista e sobrenatural; obra sobre Afrodite, Irene e Hannah.
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/
+- Site oficial: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/
+- Fonte Markdown: [raizes/a-rosa-do-inferno/README.md](raizes/a-rosa-do-inferno/README.md)
+- Obra distinta do antigo registro “A Rosa do Inferno — capítulo revisado”.
