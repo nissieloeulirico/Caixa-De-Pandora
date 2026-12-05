@@ -171,9 +171,9 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 
 
 ## Raiz · Era Divina
-- Era Divina — projeto independente em construção no universo Era: https://nissieloeulirico.wordpress.com/raiz/era-divina/
-- Capítulo 0 — A Incapaz: https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-0-o-inutil/
-- Capítulo 2 — O Perdedor e a Bailarina: https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-2-o-perdedor-e-a-bailarina/
-- Capítulo 3 — Iluminados e Anátema, o Filho da Violência: https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-3-iluminados-e-anatema/
+- Era Divina: https://nissieloeulirico.wordpress.com/raiz/era-divina/
+- Capítulo 0 — A Incapaz: https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-0-a-incapaz/
+- Capítulo 1: https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-1/
+- Capítulo 1, Parte 0 — Apresentação: https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-1/capitulo-1-parte-0-apresentacao/
+- Capítulo 1, Parte 1 — O Perdedor e a Bailarina: https://nissieloeulirico.wordpress.com/raiz/era-divina/capitulo-1/capitulo-1-parte-1-o-perdedor-e-a-bailarina/
 - Arquivo documental: https://github.com/nissieloeulirico/Caixa-De-Pandora/tree/main/raizes/era-divina/
-- Projeto independente de Gota de Orvalho e separado da categoria de rascunhos técnicos Era Universo.
