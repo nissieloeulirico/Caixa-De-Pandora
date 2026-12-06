@@ -179,35 +179,30 @@ Contrariando tudo e todos.
 As três flores se abririam.
 
 
+## Ato 1
 
+1. [Páginas do diário — O Pai](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/paginas-do-diario/)
+2. [Meninas Medrosas](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/meninas-medrosas/)
+3. [O início do fim — A Mãe](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-inicio-do-fim/)
+4. [Aquela que se curva — Irene](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/aquela-que-se-curva/)
+5. [Anjo, ou demônio?](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/anjo-ou-demonio/)
+6. [Nigrum Rose](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/nigrum-rose/)
+7. [O Nascimento de um demônio](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio/)
+8. [Sem título 1 — 1 Mês Antes Do Nascimento](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/1-mes-antes-do-nascimento/)
+9. [Sem título 2 — Sorriso Molhado](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/sorriso-molhado/)
+10. [O sábio da floresta](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-sabio-da-floresta/)
 
+O Ato 1 é organizado em atos e textos internos, não em capítulos.
+
+Índice do Ato 1: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/
 
 ## Extras
 
 Narrativas complementares, fora da sequência do Ato 1:
 
-1. [Aposento do diabo](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/aposento-do-diabo/) — versão revisada, 1924 palavras.
-2. [Amor, que é isso?](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/amor-que-e-isso/) — versão revisada, 1388 palavras.
+1. [Aposento do diabo](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/aposento-do-diabo/) — 1924 palavras.
+2. [Amor, que é isso?](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/amor-que-e-isso/) — 1388 palavras.
+3. [Sol e lua](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/sol-e-lua/) — 2250 palavras.
+4. [Custe o que custar](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/custe-o-que-custar/) — 2919 palavras.
 
-Índice dos extras: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/
-
-## Ato 1
-
-1. [Páginas do diário — O Pai](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/paginas-do-diario/).
-2. [Meninas Medrosas](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/meninas-medrosas/).
-3. [O início do fim — A Mãe](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-inicio-do-fim/).
-4. [Aquela que se curva — Irene](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/aquela-que-se-curva/).\n5. [Anjo, ou demônio?](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/anjo-ou-demonio/).\n6. [Nigrum Rose](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/nigrum-rose/).
-7. [O Nascimento de um demônio](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio/).
-8. [Sem título 1 — 1 Mês Antes Do Nascimento](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/1-mes-antes-do-nascimento/).
-9. [Sem título 2 — Sorriso Molhado](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/sorriso-molhado/).
-10. [O sábio da floresta](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-sabio-da-floresta/).
-
-O Ato 1 é organizado em atos e textos internos, não em capítulos.
-
-
-## Extras
-
-- [Aposento do diabo](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/aposento-do-diabo/) — 1924 palavras.
-- [Amor, que é isso?](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/amor-que-e-isso/) — 1388 palavras.
-- [Sol e lua](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/sol-e-lua/) — 2250 palavras.
-- [Custe o que custar](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/custe-o-que-custar/) — 2919 palavras.
+Índice dos Extras: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/
