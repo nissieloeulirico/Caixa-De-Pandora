@@ -181,6 +181,16 @@ As três flores se abririam.
 
 
 
+
+## Extras
+
+Narrativas complementares, fora da sequência do Ato 1:
+
+1. [Aposento do diabo](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/aposento-do-diabo/) — versão revisada, 1924 palavras.
+2. [Amor, que é isso?](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/amor-que-e-isso/) — versão revisada, 1388 palavras.
+
+Índice dos extras: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/
+
 ## Ato 1 — O início do fim
 
 1. Páginas do diário — O Pai.
