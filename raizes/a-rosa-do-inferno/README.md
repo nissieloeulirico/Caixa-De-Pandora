@@ -191,9 +191,9 @@ Narrativas complementares, fora da sequência do Ato 1:
 
 Índice dos extras: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/
 
-## Ato 1 — O início do fim
+## Ato 1
 
-1. Páginas do diário — O Pai.
+1. [Páginas do diário — O Pai](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/paginas-do-diario/).
 2. [Meninas Medrosas](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/meninas-medrosas/).
 3. [O início do fim — A Mãe](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-inicio-do-fim/).
 4. [Aquela que se curva — Irene](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/aquela-que-se-curva/).
