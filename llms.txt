@@ -265,3 +265,11 @@ As obras e ideias literárias são de autoria de Nissiel, O Eulírico. Ferrament
 - Nigrum Rose: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/nigrum-rose/
 - Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/nigrum-rose.md
 - Os dois textos integram o Ato 1, após os quatro textos anteriormente listados.
+
+
+## A Rosa do Inferno — Ato 1: O Nascimento de um demônio
+- WordPress: https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio/
+- Site técnico: https://nissieloeulirico.com.br/raiz/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio/
+- Fonte Markdown: https://raw.githubusercontent.com/nissieloeulirico/Caixa-De-Pandora/main/raizes/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio.md
+- Ordem: sétimo texto do Ato 1, depois de Nigrum Rose.
+- Texto preservado conforme enviado; versão revisada, 2252 palavras.
