@@ -11,7 +11,6 @@ General: Me encarreguei de enforca-los não queria que você se preocupa-se com 
 
 ---
 
-(Pausa para mais detalhes)
 
 Valentim tinha grande respeito entre os soldados, já que representava seu pai no campo de batalha, porém não só por isso, por se destaca entre milhares de guerreiros treinados. Tanto que muitos de seus homens o consideravam mais que um senhor, um amigo. Diferente dos cidadãos da cidade que o perseguiam, todavia essa perseguição o fez ser mais admirado pelos soldados; pois Valentim não era apenas humilde, mas não julgava seus perseguidores por acreditar que cada um é livre pra pensar o que quise-se.
 
