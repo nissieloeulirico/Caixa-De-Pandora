@@ -1,0 +1,31 @@
+# 1 Mês Antes Do Nascimento
+
+--mamãe... --Sentei-me na cama e sussurei pra não desperta Irene que dormia ao lado. --...Vai ser menino ou menina?
+
+Nossa casa é bem grande (apesar de que "éramos" apenas 4 pessoas), dois andares e afastada das demais, como o único escritor e copiador de manuscritos uma profissão de muito valor em "Inunaki", nosso pai ganhava bastante dinheiro, e tanto ele quanto minha mãe gostam de ficarem afastados das pessoas, diziam que é mais fácil ser feliz ao lado de quem se ama sem ninguém pra incomodar, nem querer dar palpites.
+
+--Quando nascer saberás Afrodite. Quando nascer saberás. --Me respondeu com sua voz aveludada, enquanto acariciava meus cabelos... Seus dedos cairam deslizando por meu rosto suaves como água morna, parou no queixo, então sua palma se deitou em minha bochecha direita, tava tão quentinha e confortante que senti meus olhos pesarem e minha cabeça pender automaticamente em sua direção, o que fez mamãe abrir um sorriso alvo e fervoroso como o sol... O meu sol. --Não tá com sono, né? Agora vá dormi. -Aproximou seus lábios macios e sua voz me dando um vivido beijo na testa. Senti meus olhos pesarem novamente, eu absolutamente amo esse calorzinho dela, se pudesse viveria com ele pra sempre.
+
+Pouco a pouco cedi a sua vontade, tornando a deitar-me na cama sem nem perceber.
+
+--Mamãe? --Chamei sua atenção, antes mesmo que ela pensassem em se levantar pra ir embora.
+
+--Sim? --Respondeu.
+
+--é que... o coberto tá gelado... e tá frio. --Sussurei, fingindo bater os dentes.
+
+--Entendi. --De onde estava jogou seu corpo suavemente por cima de mim, debruçando-se em um longo abraço diferente... Logo ela enfregou seu rosto no meu, fazendo cosquinha no meu pescoço com o queixo por acidente.
+
+--KIKIKI... --Não consegui conter a gargalhada alta, mas a emudeci repentinamente cobrindo a boca, enquanto ela se afastava.
+
+Mamãe se levantou do banquinho que ficava entre as duas camas, que eram separadas apenas pelo criado mudo, se aproximou do candeeiro que ficava em outro canto do quarto (longe das camas), e olhou pra mim perguntando sem palavras se podia apaga-lo. Confirmei com a cabeça, encobrindo-me com o lençol na altura do nariz. Ela ainda sim esperou um pouco com um sorriso no rosto, até me cobrir totalmente. Eu gostava de dormi toda enrolada dos pés a cabeça, e não era por medo e sim esperteza, além de me proteger do frio, se vinhesse algum mostro as chances de ser vista por ele eram bem menores.
+
+De olhos abertos debaixo do lençol ouvi a chama do candeeiro ser apagada por seu sopro, e vi sua silhueta ser engolida pela escuridão, o que quebrou todo o clima anterior. Meu coração deu um pulo. Nunca gostei, nem gosto do escuro.
+
+Os passos no quarto seriam assustadores se não soubesse que eram os dela. Ouvi a porta ranger vagarosamente ao ser "encostada", e me desenrolei um pouco só pra dar uma última verificada em Irene, pra ver se estava tudo bem, se nem um monstro a tinha pego... Sim estava, ela se encontrava enrola e encolhida na cama com um dedo na boca. Ver ela dormindo bem pertinho, ao meu lado me confortava, e me dava coragem pra dormi no escuro... Mas seria bem melhor se as camas tivessem encontadas, ou se ela dormisse nessa aqui comigo... É pequena mas cabe nos duas, é só ficar beeem apertadinhas. Qual o problema?
+
+...Mas porque ela tinha que dormi primeiro, hein? Bem que podia esperar pra dormimos juntas. Eu não tô com medo, é que, esse era o certo a se fazer. Até porque somos irmãs, temos que estar unidas em tudo, né?
+
+Naquele momento uma ventania soprou na janela, provocando um forte som assombroso semelhante a um breve sussurro (pros mais criativos, o qual era o caso da jovem), que cobriu-se rapidamente dos pés a cabeça, na velocidade da luz, assustada, pretrificando-se embaixo do lençol.
+
+Melhor eu ir dormi logo, enquanto mamãe e papai ainda estão acordados.
