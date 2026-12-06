@@ -199,3 +199,11 @@ Narrativas complementares, fora da sequência do Ato 1:
 4. [Aquela que se curva — Irene](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/aquela-que-se-curva/).
 
 O Ato 1 é organizado em atos e textos internos, não em capítulos.
+
+
+## Extras
+
+- [Aposento do diabo](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/aposento-do-diabo/) — 1924 palavras.
+- [Amor, que é isso?](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/amor-que-e-isso/) — 1388 palavras.
+- [Sol e lua](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/sol-e-lua/) — 2250 palavras.
+- [Custe o que custar](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/extras/custe-o-que-custar/) — 2919 palavras.
