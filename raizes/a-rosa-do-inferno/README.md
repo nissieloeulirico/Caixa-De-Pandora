@@ -198,6 +198,9 @@ Narrativas complementares, fora da sequência do Ato 1:
 3. [O início do fim — A Mãe](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-inicio-do-fim/).
 4. [Aquela que se curva — Irene](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/aquela-que-se-curva/).\n5. [Anjo, ou demônio?](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/anjo-ou-demonio/).\n6. [Nigrum Rose](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/nigrum-rose/).
 7. [O Nascimento de um demônio](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-nascimento-de-um-demonio/).
+8. [1 Mês Antes Do Nascimento](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/1-mes-antes-do-nascimento/).
+9. [Sorriso Molhado](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/sorriso-molhado/).
+10. [O sábio da floresta](https://nissieloeulirico.wordpress.com/raiz/a-rosa-do-inferno/ato-1/o-sabio-da-floresta/).
 
 O Ato 1 é organizado em atos e textos internos, não em capítulos.
 
